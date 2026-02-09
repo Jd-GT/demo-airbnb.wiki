@@ -118,7 +118,7 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 > **Nota:** El diseño prioriza que el **Huésped** mantenga su experiencia familiar en plataformas como Airbnb y Booking, mientras que el **Administrador** y **Asistente** centralizan el control operativo en una única interfaz unificada.
 
 #### Diagrama de Flujo
-<img width="1705" height="516" alt="image" src="https://github.com/user-attachments/assets/e67bc56d-edcb-49e0-bc72-92635f6a7735" />---
+<img width="2705" height="516" alt="image" src="https://github.com/user-attachments/assets/e67bc56d-edcb-49e0-bc72-92635f6a7735" />---
 
 ### Glosario de términos
 
