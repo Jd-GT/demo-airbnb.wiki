@@ -1,4 +1,4 @@
-![alt](url)# Definición del Producto
+# Definición del Producto
 
 ## Sección 1. Generalidades del Proyecto
 
@@ -14,10 +14,10 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 | Integrante | Correo Institucional | Foto | Rol |
 |------------|---------------------|------|-----|
-| [Nombre 1] | [email1@institucion.edu] | ![Foto 1](url_foto_1) | [Rol 1] |
-| [Nombre 2] | [email2@institucion.edu] | ![Foto 2](url_foto_2) | [Rol 2] |
-| [Juan David Salas] | [jdsalasc@eafit.edu.co] | ![Foto 3](url_foto_3) | [Rol 3] |
-| [Cristian Cabarcas] | [cccabarcal@eafit.edu.co] | ![Foto 3](url_foto_3) | [Rol 3] |
+| Nombre 1 | [email1@institucion.edu] | ![Foto 1](url_foto_1) | [Rol 1] |
+| Nombre 2 | [email2@institucion.edu] | ![Foto 2](url_foto_2) | [Rol 2] |
+| Juan David Salas | [jdsalasc@eafit.edu.co] | ![Foto 3](url_foto_3) | [Rol 3] |
+| Cristian Cabarcas | [cccabarcal@eafit.edu.co] | ![Foto 3](url_foto_3) | [Rol 3] |
 
 ---
 
@@ -118,7 +118,9 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 > **Nota:** El diseño prioriza que el **Huésped** mantenga su experiencia familiar en plataformas como Airbnb y Booking, mientras que el **Administrador** y **Asistente** centralizan el control operativo en una única interfaz unificada.
 
 #### Diagrama de Flujo
-<img width="2705" height="516" alt="image" src="https://github.com/user-attachments/assets/e67bc56d-edcb-49e0-bc72-92635f6a7735" />---
+<img width="2705" height="516" alt="image" src="https://github.com/user-attachments/assets/e67bc56d-edcb-49e0-bc72-92635f6a7735" />
+
+---
 
 ### Glosario de términos
 
@@ -215,11 +217,7 @@ Historias de usuario.
 
 ### Análisis de la competencia
 
-| Aplicación | Empresa | Costo | Factor diferenciador de nuestra solución |
-|------------|---------|-------|------------------------------------------|
-| [Aplicación 1] | [Empresa 1] | [Costo/Gratuito/Precio] | [Breve descripción del diferenciador] |
-| [Aplicación 2] | [Empresa 2] | [Costo/Gratuito/Precio] | [Breve descripción del diferenciador] |
-| [Aplicación 3] | [Empresa 3] | [Costo/Gratuito/Precio] | [Breve descripción del diferenciador] |
+<img width="1126" height="655" alt="image" src="https://github.com/user-attachments/assets/2c66f57e-84e0-49e7-b020-e6ec62261d61" />
 
 ---
 
