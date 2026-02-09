@@ -299,36 +299,37 @@ Historias de usuario.
 
 | Aspecto | Descripción |
 |---------|-------------|
-| **MVP** | [Alcance del MVP a desarrollar] |
-| **Solución completa** | [Visión completa del producto final] |
-| **Diferencias** | [Qué queda fuera del MVP para futuras iteraciones] |
+| **MVP** | Sistema centralizado para gestión de 1-5 propiedades con: calendario unificado, sincronización bidireccional con Airbnb/Booking, gestión de reservas manuales/automáticas, roles básicos (admin/asistente), reportes de ocupación e ingresos, y alertas de conflicto. |
+| **Solución completa** | Plataforma multi-propiedad escalable con: integración (Airbnb, Booking), canal de reservas directas (website white-label), gestión de limpieza y mantenimiento, pagos en línea integrados, CRM de huéspedes, y analytics avanzados con predicción de demanda. |
+| **Diferencias** | Fuera del MVP: Website de reservas directas, integración con OTAs adicionales (Expedia, Vrbo), pasarela de pagos propia, módulo de housekeeping, CRM avanzado, inteligencia de precios dinámica, y multi-idioma/multi-moneda. |
 
 ---
 
 ## Dimensiones del sistema y Requisitos no funcionales
 
-### Dimensiones esperadas:
+### Dimensiones esperadas (MVP):
 
 | Métrica | Valor esperado |
 |---------|----------------|
-| Tiempo de respuesta | [X segundos/milisegundos] |
-| Usuarios concurrentes | [Número estimado] |
-| Peticiones por segundo | [Número estimado] |
-| Volumen de datos | [GB/TB estimados] |
-| Disponibilidad | [99.X%] |
+| Tiempo de respuesta | < 2 segundos (carga de calendario), < 500ms (sincronización webhook) |
+| Usuarios concurrentes | 5-10 usuarios directos (admin/asistentes) por cuenta |
+| Peticiones por segundo | 10-20 req/s (picos durante sincronizaciones masivas) |
+| Volumen de datos | < 10 GB por propiedad/año (reservas, huéspedes, logs) |
+| Disponibilidad | 99.5% (mantenimiento programado ventanas de 2am-4am) |
+| Propiedades por cuenta | 1-5 (MVP) |
+| Reservas mensuales | 50-200 por propiedad |
 
 ### Requisitos No Funcionales:
 
-| Categoría | Requisito | Descripción |
-|-----------|-----------|-------------|
-| Seguridad | [RNF-001] | [Descripción] |
-| Accesibilidad | [RNF-002] | [Descripción] |
-| Usabilidad | [RNF-003] | [Descripción] |
-| Escalabilidad | [RNF-004] | [Descripción] |
-| Rendimiento | [RNF-005] | [Descripción] |
-
+| Categoría | ID | Requisito | Descripción |
+|-----------|:--:|:----------|:------------|
+| **Seguridad** | RNF-001 | Autenticación segura | JWT con refresh tokens, contraseñas hasheadas |
+| **Seguridad** | RNF-002 | Protección de datos | Cumplimiento básico de protección de datos de huéspedes |
+| **Seguridad** | RNF-003 | Control de acceso | RBAC (Role-Based Access Control) - Admin accede a todo, Asistente solo a operaciones |
+| **Usabilidad** | RNF-004 | Interfaz intuitiva | Calendario tipo Google Calendar/Outlook, notificaciones en tiempo real |
+| **Escalabilidad** | RNF-005 | Arquitectura modular | Microservicios separados: auth, calendar, sync, notifications |
+| **Mantenibilidad** | RNF-06| Código documentado | 80% cobertura de tests, documentación API (OpenAPI/Swagger), logging centralizado |
 ---
-
 ## Modelado del dominio
 
 ### Entidades principales:
