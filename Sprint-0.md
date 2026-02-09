@@ -114,7 +114,7 @@ Descripción textual o a través de un diagrama de flujo que demuestra cómo **C
 
 &gt; Diligenciado en plataforma de gestión de proyectos.
 
-**Enlace al backlog:** [Ver en Jira/Azure DevOps/Trello](url_backlog)
+**Enlace al backlog:** (https://github.com/users/Jd-GT/projects/2/views/2)
 
 **Resumen:**
 - **Total historias de usuario:** [Número, mínimo 20]
