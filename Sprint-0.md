@@ -4,7 +4,9 @@
 
 ### Descripción del problema y su solución software
 
-Breve descripción del problema que intentan resolver, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada.
+El problema identificado es la gestión desorganizada y fragmentada de alojamientos cuando se utilizan múltiples plataformas de reservas como Airbnb, Booking y similares. Durante la clase se evidenció que administrar reservas desde diferentes sistemas genera errores de disponibilidad, cruces de fechas, pérdida de información y mayor carga operativa, lo que dificulta una gestión eficiente del alojamiento.
+Como solución, se propone el desarrollo de una plataforma centralizada de administración de alojamientos, que permita integrar y gestionar en un solo lugar las reservas provenientes de distintas plataformas. El software incluirá como requisito funcional principal un calendario unificado, donde se visualicen de forma clara y sincronizada todas las reservas, mostrando fechas ocupadas, disponibilidad y origen de cada reserva. Esta herramienta busca optimizar la administración, reducir errores y mejorar la toma de decisiones, dando respuesta directa a la necesidad detectada en los retos planteados durante la clase.
+
 
 ---
 
@@ -15,7 +17,7 @@ Breve descripción del problema que intentan resolver, acorde a los retos plante
 | [Nombre 1] | [email1@institucion.edu] | ![Foto 1](url_foto_1) | [Rol 1] |
 | [Nombre 2] | [email2@institucion.edu] | ![Foto 2](url_foto_2) | [Rol 2] |
 | [Nombre 3] | [email3@institucion.edu] | ![Foto 3](url_foto_3) | [Rol 3] |
-| ... | ... | ... | ... |
+| [Cristian Cabarcas] | [cccabarcal@eafit.edu.co] | ![Foto 3](url_foto_3) | [Rol 3] |
 
 ---
 
