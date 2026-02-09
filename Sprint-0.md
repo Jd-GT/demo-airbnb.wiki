@@ -35,9 +35,8 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 - [Sistema/Hardware 2]
 - [Sistema/Hardware 3]
 
-&gt; **RECOMENDACIÓN:** Elaborar un diagrama de contexto.
 
-![Diagrama de Contexto] 
+#### Diagrama de Contexto] 
 <img width="1703" height="603" alt="image" src="https://github.com/user-attachments/assets/ce8e161a-e717-4f62-a6af-d461ddbb890c" />
 
 
@@ -45,45 +44,79 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 ### Descripción del proceso de interacción
 
-Descripción textual o a través de un diagrama de flujo que demuestra cómo **CADA TIPO DE USUARIO** interactúa con el sistema.
+### Descripción del proceso de interacción
 
-Tipos de usuarios
+Descripción textual y diagramática de cómo **cada tipo de usuario** interactúa con el sistema.
 
-Administrador / Propietario
+---
 
-Asistente de gestión
+#### 👤 Tipos de Usuarios
 
-Huésped (indirecto, a través de plataformas externas)
+| Rol | Descripción | Nivel de Interacción |
+|-----|-------------|---------------------|
+| 🏢 **Administrador / Propietario** | Gestor principal del sistema con control total | Directo - Plataforma principal |
+| 👨‍💼 **Asistente de Gestión** | Operador encargado del día a día operativo | Directo - Plataforma principal |
+| 🧳 **Huésped** | Cliente final que realiza reservas | Indirecto - Vía plataformas externas |
 
-Descripción textual de interacción
+---
 
-Administrador / Propietario
+#### 🔄 Flujos de Interacción por Rol
 
-Registra propiedades.
+##### 🏢 Administrador / Propietario
 
-Conecta plataformas como Airbnb y Booking.
+&gt; **Perfil:** Usuario con permisos completos de configuración y supervisión.
 
-Gestiona precios, disponibilidad y reglas.
+| Paso | Acción | Resultado |
+|:----:|--------|-----------|
+| 1 | **Registra propiedades** | Crea inventario de alojamientos en el sistema |
+| 2 | **Conecta plataformas** (Airbnb, Booking, etc.) | Sincronización automática de calendarios |
+| 3 | **Configura precios y disponibilidad** | Tarifas dinámicas y reglas de negocio activas |
+| 4 | **Visualiza reportes** | Dashboard con métricas de ocupación e ingresos |
+| 5 | **Supervisa reservas** | Calendario unificado con todas las fuentes |
 
-Visualiza reportes de ocupación e ingresos.
+**Objetivo principal:** Maximizar ingresos y optimizar la gestión de múltiples propiedades.
 
-Supervisa todas las reservas en el calendario unificado.
+---
 
-Asistente de gestión
+##### 👨‍💼 Asistente de Gestión
 
-Consulta el calendario de reservas.
+&gt; **Perfil:** Usuario operativo enfocado en la ejecución diaria.
 
-Actualiza estados de reservas.
+| Paso | Acción | Resultado |
+|:----:|--------|-----------|
+| 1 | **Consulta calendario** | Visión actualizada de reservas entrantes y salientes |
+| 2 | **Actualiza estados** | Modificación de estados: confirmada, check-in, check-out, cancelada |
+| 3 | **Registra reservas manuales** | Ingreso de reservas telefónicas o walk-in |
+| 4 | **Gestiona cambios** | Modificaciones de fechas, huéspedes o cancelaciones |
 
-Registra reservas manuales.
+**Objetivo principal:** Asegurar una operación fluida y atención oportuna a huéspedes.
 
-Atiende cambios y cancelaciones.
+---
 
-Huésped
+##### 🧳 Huésped (Interacción Indirecta)
 
-Realiza reservas desde Airbnb, Booking u otras plataformas.
+&gt; **Perfil:** Cliente final que **no accede directamente** a la plataforma principal.
 
-El sistema recibe y sincroniza automáticamente su reserva.
+| Acción del Huésped | Proceso en el Sistema | Notificación |
+|-------------------|----------------------|--------------|
+| Realiza reserva en Airbnb/Booking | Sistema recibe y sincroniza automáticamente | Email/SMS a Administrador y Asistente |
+| Modifica fechas | Calendario se actualiza en tiempo real | Alerta de cambio a equipo interno |
+| Cancela reserva | Disponibilidad se libera instantáneamente | Notificación de cancelación |
+
+**Objetivo principal:** Experiencia de reserva seamless sin fricción tecnológica visible.
+---
+
+#### 🎯 Resumen de Interacciones
+
+| Rol | Canal de Acceso | Frecuencia de Uso | Funciones Clave |
+|-----|----------------|-------------------|-----------------|
+| Administrador | Web App | Diaria/Semanal | Configuración, Reportes, Estrategia |
+| Asistente | Web App | Continua (diaria) | Operación, Calendario, Atención |
+| Huésped | Plataformas externas | Eventual (reserva) | Reserva, Pago, Comunicación |
+
+---
+
+> **Nota:** El diseño prioriza que el **Huésped** mantenga su experiencia familiar en plataformas como Airbnb y Booking, mientras que el **Administrador** y **Asistente** centralizan el control operativo en una única interfaz unificada.
 ![Diagrama de Flujo](url_diagrama_flujo)
 
 ---
