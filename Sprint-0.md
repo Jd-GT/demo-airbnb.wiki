@@ -42,7 +42,6 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 ---
 
-### Descripción del proceso de interacción
 
 ### Descripción del proceso de interacción
 
@@ -117,27 +116,57 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 ---
 
 > **Nota:** El diseño prioriza que el **Huésped** mantenga su experiencia familiar en plataformas como Airbnb y Booking, mientras que el **Administrador** y **Asistente** centralizan el control operativo en una única interfaz unificada.
-![Diagrama de Flujo](url_diagrama_flujo)
+
+- ![Diagrama de Flujo](url_diagrama_flujo)
 
 ---
 
 ### Glosario de términos
 
-Propiedad: Alojamiento registrado en el sistema.
+> Definición de conceptos, términos y expresiones particulares al dominio del sistema.
 
-Reserva: Bloque de fechas asociadas a un huésped.
+---
 
-Calendario Unificado: Vista central que muestra todas las reservas de todas las plataformas.
+#### 🏠 Conceptos del Negocio
 
-Sincronización: Proceso automático de intercambio de datos entre plataformas.
+| Término | Definición | Contexto de uso |
+|:--------|:-----------|:----------------|
+| **Propiedad** | Alojamiento registrado en el sistema (casa, apartamento, habitación, etc.) | Gestión de inventario físico |
+| **Reserva** | Bloque de fechas asociadas a un huésped específico, con datos de contacto y estado de la estadía | Operación diaria, calendario |
+| **Disponibilidad** | Estado de las fechas de una propiedad (libres u ocupadas) | Sincronización, reportes |
 
-Disponibilidad: Fechas libres u ocupadas de una propiedad.
+---
 
-Overbooking: Conflicto por reservas simultáneas en la misma fecha.
+#### ⚙️ Funcionalidades del Sistema
 
-MVP: Versión mínima viable del sistema.
+| Término | Definición | Beneficio |
+|:--------|:-----------|:----------|
+| **Calendario Unificado** | Vista centralizada que muestra todas las reservas provenientes de todas las plataformas conectadas en una única interfaz | Evita consultar múltiples sitios |
+| **Sincronización** | Proceso automático de intercambio de datos entre el sistema y las plataformas externas (bidireccional) | Mantiene información actualizada en tiempo real |
 
-Plataformas externas: Servicios como Airbnb y Booking.
+---
+
+#### ⚠️ Situaciones Operativas
+
+| Término | Definición | Prevención/Resolución |
+|:--------|:-----------|:----------------------|
+| **Overbooking** | Conflicto generado por reservas simultáneas en las mismas fechas para la misma propiedad | Sincronización en tiempo real y bloqueo automático de fechas |
+
+---
+
+#### 🔗 Integraciones
+
+| Término | Definición | Ejemplos |
+|:--------|:-----------|:---------|
+| **Plataformas externas** | Servicios de terceros donde los huéspedes realizan reservas y que se integran con el sistema | Airbnb, Booking.com, Vrbo, Expedia |
+
+---
+
+#### 🚀 Metodología de Desarrollo
+
+| Término | Definición | Alcance en el proyecto |
+|:--------|:-----------|:-----------------------|
+| **MVP** (*Minimum Viable Product*) | Versión mínima viable del sistema con las funcionalidades esenciales para operar y validar el modelo de negocio | Incluye: gestión de propiedades, sincronización básica, calendario unificado y roles de usuario |
 
 ---
 
