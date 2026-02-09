@@ -1,51 +1,280 @@
-Sección 1
-Generalidades del Proyecto
+# Definición del Producto
 
-Descripción del problema y su solución software:
+## Sección 1. Generalidades del Proyecto
 
+### Descripción del problema y su solución software
 
-Personas y roles del proyecto:
+Breve descripción del problema que intentan resolver, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada.
 
+---
 
+### Personas y roles del proyecto
 
-Público objetivo y contexto:
+| Integrante | Correo Institucional | Foto | Rol |
+|------------|---------------------|------|-----|
+| [Nombre 1] | [email1@institucion.edu] | ![Foto 1](url_foto_1) | [Rol 1] |
+| [Nombre 2] | [email2@institucion.edu] | ![Foto 2](url_foto_2) | [Rol 2] |
+| [Nombre 3] | [email3@institucion.edu] | ![Foto 3](url_foto_3) | [Rol 3] |
+| ... | ... | ... | ... |
 
+---
 
-Descripción del proceso de interacción:
+### Público objetivo y contexto
 
+#### Tipos de usuarios que interactuarán con el sistema:
 
+1. **[Tipo de usuario 1]**: [Descripción detallada]
+2. **[Tipo de usuario 2]**: [Descripción detallada]
+3. **[Tipo de usuario 3]**: [Descripción detallada]
 
-Glosario de términos:
+#### Sistemas de software y hardware que interactuarán con el sistema:
 
+- [Sistema/Hardware 1]
+- [Sistema/Hardware 2]
+- [Sistema/Hardware 3]
 
+&gt; **RECOMENDACIÓN:** Elaborar un diagrama de contexto.
 
+![Diagrama de Contexto](url_diagrama_contexto)
 
-Sección 2
-Determinación de necesidades
+---
 
-Requisitos Funcionales:
+### Descripción del proceso de interacción
 
+Descripción textual o a través de un diagrama de flujo que demuestra cómo **CADA TIPO DE USUARIO** interactúa con el sistema.
 
+#### [Tipo de Usuario 1]
+1. [Paso 1]
+2. [Paso 2]
+3. [Paso 3]
 
-Análisis de la competencia:
+#### [Tipo de Usuario 2]
+1. [Paso 1]
+2. [Paso 2]
+3. [Paso 3]
 
+![Diagrama de Flujo](url_diagrama_flujo)
 
+---
 
+### Glosario de términos
 
+| Término | Definición |
+|---------|------------|
+| [Término 1] | [Definición específica del concepto particular al problema] |
+| [Término 2] | [Definición específica del concepto particular al problema] |
+| [Término 3] | [Definición específica del concepto particular al problema] |
 
+---
 
+## Sección 2. Determinación de necesidades
 
-Sección 3
+### Requisitos Funcionales
 
-Story Mapping:
+#### Técnicas utilizadas para la Elicitación de Requerimientos:
 
+| Técnica | Participantes | Fecha | Evidencia |
+|---------|--------------|-------|-----------|
+| [Técnica 1] | [Participantes] | [Fecha] | [Enlace/Archivo] |
+| [Técnica 2] | [Participantes] | [Fecha] | [Enlace/Archivo] |
 
+#### Requisitos Funcionales identificados:
 
-Backlog:
+1. **RF-001**: [Descripción del requisito]
+2. **RF-002**: [Descripción del requisito]
+3. **RF-003**: [Descripción del requisito]
 
+---
 
+### Análisis de la competencia
 
-Sprint 1 Planning:
+| Aplicación | Empresa | Costo | Factor diferenciador de nuestra solución |
+|------------|---------|-------|------------------------------------------|
+| [Aplicación 1] | [Empresa 1] | [Costo/Gratuito/Precio] | [Breve descripción del diferenciador] |
+| [Aplicación 2] | [Empresa 2] | [Costo/Gratuito/Precio] | [Breve descripción del diferenciador] |
+| [Aplicación 3] | [Empresa 3] | [Costo/Gratuito/Precio] | [Breve descripción del diferenciador] |
 
+---
 
+## Sección 3. User Story Mapping y Backlog del Producto
 
+### Story Mapping
+
+&gt; Realizado en herramienta externa.
+
+**Enlace:** [Ver Story Mapping en Miro/Canva](url_story_mapping)
+
+![Captura del Story Mapping](url_imagen_story_mapping)
+
+---
+
+### Backlog del Producto
+
+&gt; Diligenciado en plataforma de gestión de proyectos.
+
+**Enlace al backlog:** [Ver en Jira/Azure DevOps/Trello](url_backlog)
+
+**Resumen:**
+- **Total historias de usuario:** [Número, mínimo 20]
+- **Total épicas:** [Número, mínimo 3]
+
+| Épica | ID | Historia de Usuario | Prioridad |
+|-------|----|---------------------|-----------|
+| [Épica 1] | HU-001 | [Como... quiero... para...] | Alta/Media/Baja |
+| [Épica 1] | HU-002 | [Como... quiero... para...] | Alta/Media/Baja |
+| [Épica 2] | HU-003 | [Como... quiero... para...] | Alta/Media/Baja |
+
+---
+
+### Sprint 1 Planning
+
+#### Historia de Usuario: [HU-XXX] - [Título]
+
+| Campo | Detalle |
+|-------|---------|
+| **Historia** | Como [rol], quiero [funcionalidad], para [beneficio] |
+| **Estimación** | [X story points / X horas] |
+| **Responsable** | [Nombre del integrante] |
+
+**Lista de tareas:**
+- [ ] [Tarea 1]
+- [ ] [Tarea 2]
+- [ ] [Tarea 3]
+
+**Criterios de aceptación:**
+1. [Criterio 1]
+2. [Criterio 2]
+3. [Criterio 3]
+
+---
+
+#### Historia de Usuario: [HU-XXX] - [Título]
+
+| Campo | Detalle |
+|-------|---------|
+| **Historia** | Como [rol], quiero [funcionalidad], para [beneficio] |
+| **Estimación** | [X story points / X horas] |
+| **Responsable** | [Nombre del integrante] |
+
+**Lista de tareas:**
+- [ ] [Tarea 1]
+- [ ] [Tarea 2]
+- [ ] [Tarea 3]
+
+**Criterios de aceptación:**
+1. [Criterio 1]
+2. [Criterio 2]
+3. [Criterio 3]
+
+---
+
+# Diseño de la Arquitectura
+
+## Alcance
+
+| Aspecto | Descripción |
+|---------|-------------|
+| **MVP** | [Alcance del MVP a desarrollar] |
+| **Solución completa** | [Visión completa del producto final] |
+| **Diferencias** | [Qué queda fuera del MVP para futuras iteraciones] |
+
+---
+
+## Dimensiones del sistema y Requisitos no funcionales
+
+### Dimensiones esperadas:
+
+| Métrica | Valor esperado |
+|---------|----------------|
+| Tiempo de respuesta | [X segundos/milisegundos] |
+| Usuarios concurrentes | [Número estimado] |
+| Peticiones por segundo | [Número estimado] |
+| Volumen de datos | [GB/TB estimados] |
+| Disponibilidad | [99.X%] |
+
+### Requisitos No Funcionales:
+
+| Categoría | Requisito | Descripción |
+|-----------|-----------|-------------|
+| Seguridad | [RNF-001] | [Descripción] |
+| Accesibilidad | [RNF-002] | [Descripción] |
+| Usabilidad | [RNF-003] | [Descripción] |
+| Escalabilidad | [RNF-004] | [Descripción] |
+| Rendimiento | [RNF-005] | [Descripción] |
+
+---
+
+## Modelado del dominio
+
+### Entidades principales:
+
+1. **[Entidad 1]**: [Descripción de la entidad y su propósito en el dominio]
+2. **[Entidad 2]**: [Descripción de la entidad y su propósito en el dominio]
+3. **[Entidad 3]**: [Descripción de la entidad y su propósito en el dominio]
+
+### Diagrama del dominio:
+
+![Diagrama de Clases/Entidad-Relación/Contextos Acotados](url_diagrama_dominio)
+
+---
+
+## Descripción de los componentes
+
+| Componente | Descripción | Función específica | Tecnologías |
+|--------------|-------------|-------------------|-------------|
+| [Componente 1] | [Breve descripción] | [Función específica] | [Lista de tecnologías] |
+| [Componente 2] | [Breve descripción] | [Función específica] | [Lista de tecnologías] |
+| [Componente 3] | [Breve descripción] | [Función específica] | [Lista de tecnologías] |
+
+---
+
+## Diagrama de componentes del sistema
+
+![Diagrama de Componentes](url_diagrama_componentes)
+
+### Justificación del diseño:
+
+[Explicación de por qué se eligió esta arquitectura, considerando:]
+- Tipo de aplicación ([Web/Móvil/Escritorio/Distribuida])
+- Requisitos no funcionales prioritarios ([Seguridad/Escalabilidad/Rendimiento/etc.])
+- [Otras consideraciones relevantes]
+
+---
+
+# Diseño de Interfaces
+
+## Prototipo
+
+**Herramienta utilizada:** [Figma/Adobe XD/Balsamiq/Marvel/etc.]
+
+**Enlace al prototipo interactivo:** [URL del prototipo](url_prototipo)
+
+![Capturas del prototipo](url_capturas_prototipo)
+
+---
+
+## Prueba de prototipo
+
+### Información de la sesión:
+
+| Campo | Detalle |
+|-------|---------|
+| **Fecha** | [Fecha de la sesión] |
+| **Participantes** | [Usuarios que probaron el prototipo] |
+| **Moderador** | [Quién dirigió la prueba] |
+
+### Casos de prueba:
+
+| ID | Caso de prueba | Resultado | Observaciones |
+|----|----------------|-----------|---------------|
+| CP-001 | [Descripción del flujo a probar] | ✅ Aceptado / ❌ Rechazado | [Notas] |
+| CP-002 | [Descripción del flujo a probar] | ✅ Aceptado / ❌ Rechazado | [Notas] |
+| CP-003 | [Descripción del flujo a probar] | ✅ Aceptado / ❌ Rechazado | [Notas] |
+
+### Resultado general:
+
+- **¿El usuario aceptó el diseño?** [Sí / No / Con modificaciones]
+- **Feedback principal:** [Resumen de los comentarios más importantes]
+- **Ajustes solicitados:** [Lista de cambios a realizar]
+
+---
