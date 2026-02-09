@@ -16,7 +16,7 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 |------------|---------------------|------|-----|
 | [Nombre 1] | [email1@institucion.edu] | ![Foto 1](url_foto_1) | [Rol 1] |
 | [Nombre 2] | [email2@institucion.edu] | ![Foto 2](url_foto_2) | [Rol 2] |
-| [Nombre 3] | [email3@institucion.edu] | ![Foto 3](url_foto_3) | [Rol 3] |
+| [Juan David Salas] | [jdsalasc@eafit.edu.co] | ![Foto 3](url_foto_3) | [Rol 3] |
 | [Cristian Cabarcas] | [cccabarcal@eafit.edu.co] | ![Foto 3](url_foto_3) | [Rol 3] |
 
 ---
@@ -37,7 +37,9 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 &gt; **RECOMENDACIÓN:** Elaborar un diagrama de contexto.
 
-![Diagrama de Contexto](url_diagrama_contexto)
+![Diagrama de Contexto] 
+<img width="1703" height="603" alt="image" src="https://github.com/user-attachments/assets/ce8e161a-e717-4f62-a6af-d461ddbb890c" />
+
 
 ---
 
