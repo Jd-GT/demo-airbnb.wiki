@@ -1,4 +1,4 @@
-# Definición del Producto
+![alt](url)# Definición del Producto
 
 ## Sección 1. Generalidades del Proyecto
 
@@ -33,10 +33,10 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 - [Sistema/Hardware 1]
 - [Sistema/Hardware 2]
-- [Sistema/Hardware 3]
+- [Sistema/Hardware 3][text](url)
 
 
-#### Diagrama de Contexto] 
+#### Diagrama de Contexto
 <img width="1703" height="603" alt="image" src="https://github.com/user-attachments/assets/ce8e161a-e717-4f62-a6af-d461ddbb890c" />
 
 
@@ -117,11 +117,8 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 > **Nota:** El diseño prioriza que el **Huésped** mantenga su experiencia familiar en plataformas como Airbnb y Booking, mientras que el **Administrador** y **Asistente** centralizan el control operativo en una única interfaz unificada.
 
-- ![Diagrama de Flujo] 
-<img width="1436" height="250" alt="image" src="https://github.com/user-attachments/assets/d65f86ac-e1d2-4946-9052-f3ca31bfdca6" />
-
-
----
+#### Diagrama de Flujo
+<img width="1705" height="516" alt="image" src="https://github.com/user-attachments/assets/e67bc56d-edcb-49e0-bc72-92635f6a7735" />---
 
 ### Glosario de términos
 
