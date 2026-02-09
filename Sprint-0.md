@@ -45,27 +45,64 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 Descripción textual o a través de un diagrama de flujo que demuestra cómo **CADA TIPO DE USUARIO** interactúa con el sistema.
 
-#### [Tipo de Usuario 1]
-1. [Paso 1]
-2. [Paso 2]
-3. [Paso 3]
+Tipos de usuarios
 
-#### [Tipo de Usuario 2]
-1. [Paso 1]
-2. [Paso 2]
-3. [Paso 3]
+Administrador / Propietario
 
+Asistente de gestión
+
+Huésped (indirecto, a través de plataformas externas)
+
+Descripción textual de interacción
+
+Administrador / Propietario
+
+Registra propiedades.
+
+Conecta plataformas como Airbnb y Booking.
+
+Gestiona precios, disponibilidad y reglas.
+
+Visualiza reportes de ocupación e ingresos.
+
+Supervisa todas las reservas en el calendario unificado.
+
+Asistente de gestión
+
+Consulta el calendario de reservas.
+
+Actualiza estados de reservas.
+
+Registra reservas manuales.
+
+Atiende cambios y cancelaciones.
+
+Huésped
+
+Realiza reservas desde Airbnb, Booking u otras plataformas.
+
+El sistema recibe y sincroniza automáticamente su reserva.
 ![Diagrama de Flujo](url_diagrama_flujo)
 
 ---
 
 ### Glosario de términos
 
-| Término | Definición |
-|---------|------------|
-| [Término 1] | [Definición específica del concepto particular al problema] |
-| [Término 2] | [Definición específica del concepto particular al problema] |
-| [Término 3] | [Definición específica del concepto particular al problema] |
+Propiedad: Alojamiento registrado en el sistema.
+
+Reserva: Bloque de fechas asociadas a un huésped.
+
+Calendario Unificado: Vista central que muestra todas las reservas de todas las plataformas.
+
+Sincronización: Proceso automático de intercambio de datos entre plataformas.
+
+Disponibilidad: Fechas libres u ocupadas de una propiedad.
+
+Overbooking: Conflicto por reservas simultáneas en la misma fecha.
+
+MVP: Versión mínima viable del sistema.
+
+Plataformas externas: Servicios como Airbnb y Booking.
 
 ---
 
@@ -75,10 +112,35 @@ Descripción textual o a través de un diagrama de flujo que demuestra cómo **C
 
 #### Técnicas utilizadas para la Elicitación de Requerimientos:
 
-| Técnica | Participantes | Fecha | Evidencia |
-|---------|--------------|-------|-----------|
-| [Técnica 1] | [Participantes] | [Fecha] | [Enlace/Archivo] |
-| [Técnica 2] | [Participantes] | [Fecha] | [Enlace/Archivo] |
+Técnicas utilizadas
+
+Entrevistas con usuarios (propietarios).
+
+Lluvia de ideas en clase.
+
+Análisis de sistemas existentes.
+
+Escenarios de uso.
+
+Participantes
+
+Equipo de desarrollo.
+
+Propietarios de alojamientos (usuarios potenciales).
+
+Docente del curso.
+
+Momento
+
+Fase inicial del proyecto (semana de levantamiento de requisitos).
+
+Evidencias
+
+Listado de requisitos funcionales.
+
+Diagramas de contexto.
+
+Historias de usuario.
 
 #### Requisitos Funcionales identificados:
 
