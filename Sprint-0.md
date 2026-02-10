@@ -25,15 +25,19 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 #### Tipos de usuarios que interactuarán con el sistema:
 
-1. **[Tipo de usuario 1]**: [Descripción detallada]
-2. **[Tipo de usuario 2]**: [Descripción detallada]
-3. **[Tipo de usuario 3]**: [Descripción detallada]
+1. **[Administrador de propiedades]**: [Gestiona todas las propiedades, reservas y pagos,Supervisa el estado de las reservas y finanzas por propiedad,Configura reglas de precios, descuentos y programas de referidos,Recibe reportes consolidados del negocio y controla el acceso de otros usuarios]
+2. **[Cliente final (huésped o viajero)]**: [Consulta disponibilidad de alojamientos,Realiza reservas y pagos parciales o totales,Recibe notificaciones automáticas sobre su reserva (vouchers, WiFi, mensajes de bienvenida, encuestas de satisfacción),Puede participar en el programa de referidos para obtener beneficios]
+3. **[Personal de limpieza y mantenimiento]**: [Recibe notificaciones de nuevas reservas o cancelaciones,Visualiza el calendario de limpieza y mantenimiento por propiedad,Actualiza el estado de limpieza y reporta incidencias para cada alojamiento]
 
 #### Sistemas de software y hardware que interactuarán con el sistema:
 
-- [Sistema/Hardware 1]
-- [Sistema/Hardware 2]
-- [Sistema/Hardware 3][text](url)
+- [Plataforma web de gestión]
+- [CRM integrado]
+- [Sistema de notificaciones]
+- [Sistemas de pago]
+- [Dispositivos móviles]
+
+
 
 
 #### Diagrama de Contexto
