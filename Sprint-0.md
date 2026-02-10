@@ -181,37 +181,19 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 #### Técnicas utilizadas para la Elicitación de Requerimientos:
 
-Técnicas utilizadas
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Técnica | Participantes | Momento | Evidencias
+-- | -- | -- | --
+Entrevistas con usuarios (propietarios) | Propietarios de alojamientos, equipo de desarrollo | Fase inicial del proyecto (levantamiento de requisitos) | Listado de requerimientos funcionales, notas de entrevistas
+Lluvia de ideas en clase | Equipo de desarrollo, docente del curso | Fase inicial del proyecto | Historias de usuario, mapas de ideas
+Análisis de sistemas existentes | Equipo de desarrollo | Fase inicial del proyecto | Documentación de sistemas similares, diagramas de flujo
+Escenarios de uso | Equipo de desarrollo, propietarios | Fase inicial del proyecto | Historias de usuario, diagramas de contexto
 
-Entrevistas con usuarios (propietarios).
-
-Lluvia de ideas en clase.
-
-Análisis de sistemas existentes.
-
-Escenarios de uso.
-
-Participantes
-
-Equipo de desarrollo.
-
-Propietarios de alojamientos (usuarios potenciales).
-
-Docente del curso.
-
-Momento
-
-Fase inicial del proyecto (semana de levantamiento de requisitos).
-
-Evidencias
-
-Listado de requisitos funcionales.
-
-Diagramas de contexto.
-
-Historias de usuario.
-
-#### Requisitos Funcionales identificados:
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 1. **RF-001**: [Descripción del requisito]
 2. **RF-002**: [Descripción del requisito]
