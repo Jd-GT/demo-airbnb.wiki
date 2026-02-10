@@ -179,26 +179,25 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ### Requisitos Funcionales
 
-#### Técnicas utilizadas para la Elicitación de Requerimientos:
+### Técnicas utilizadas para la Elicitación de Requerimientos
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Técnica | Participantes | Momento | Evidencias
--- | -- | -- | --
-Entrevistas con usuarios (propietarios) | Propietarios de alojamientos, equipo de desarrollo | Fase inicial del proyecto (levantamiento de requisitos) | Listado de requerimientos funcionales, notas de entrevistas
-Lluvia de ideas en clase | Equipo de desarrollo, docente del curso | Fase inicial del proyecto | Historias de usuario, mapas de ideas
-Análisis de sistemas existentes | Equipo de desarrollo | Fase inicial del proyecto | Documentación de sistemas similares, diagramas de flujo
-Escenarios de uso | Equipo de desarrollo, propietarios | Fase inicial del proyecto | Historias de usuario, diagramas de contexto
+| Técnica | Participantes | Momento | Evidencias |
+|---------|---------------|---------|------------|
+| Entrevistas con usuarios (propietarios) | Propietarios de alojamientos, equipo de desarrollo | Fase inicial del proyecto (levantamiento de requisitos) | Listado de requerimientos funcionales, notas de entrevistas |
+| Lluvia de ideas en clase | Equipo de desarrollo, docente del curso | Fase inicial del proyecto | Historias de usuario, mapas de ideas |
+| Análisis de sistemas existentes | Equipo de desarrollo | Fase inicial del proyecto | Documentación de sistemas similares, diagramas de flujo |
+| Escenarios de uso | Equipo de desarrollo, propietarios | Fase inicial del proyecto | Historias de usuario, diagramas de contexto |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+### Requisitos Funcionales identificados
 
-1. **RF-001**: [Descripción del requisito]
-2. **RF-002**: [Descripción del requisito]
-3. **RF-003**: [Descripción del requisito]
-
+| ID | Requisito | Descripción |
+|----|-----------|-------------|
+| RF-001 | Gestión de Propiedades | Permitir al administrador crear, editar y eliminar propiedades. Soportar múltiples propiedades con información completa: nombre, ubicación, número de habitaciones, tarifas, fotografías y servicios disponibles. |
+| RF-002 | Gestión de Reservas | Permitir a los clientes realizar reservas indicando fechas, número de huéspedes y opciones de alojamiento. Registrar pagos parciales y totales, así como abonos y saldo pendiente. Permitir cancelaciones y modificaciones. Generar vouchers o facturas automáticamente. |
+| RF-003 | Gestión de Clientes (CRM) | Registrar y actualizar información de clientes, mantener historial de reservas y pagos, implementar programa de referidos y enviar notificaciones automáticas (WhatsApp y correo). |
+| RF-004 | Control Financiero por Propiedad | Registrar gastos por propiedad (mantenimiento, limpieza, suministros), registrar abonos y pagos recibidos, generar reportes financieros por propiedad o periodo. |
+| RF-005 | Notificaciones Automáticas | Enviar mensaje de bienvenida y clave de WiFi al cliente, notificar al personal de limpieza y mantenimiento sobre reservas o cancelaciones, enviar recordatorios de pago según saldo pendiente. |
+| RF-006 | Sistema de Reportes y Estadísticas | Generar reportes de ocupación por propiedad y periodo, reportes de ingresos y gastos, métricas de satisfacción y desempeño del personal. |
 ---
 
 ### Análisis de la competencia
