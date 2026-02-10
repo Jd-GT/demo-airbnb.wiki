@@ -224,15 +224,6 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 **Enlace al backlog:** (https://github.com/users/Jd-GT/projects/2/views/2)
 
-**Resumen:**
-- **Total historias de usuario:** [Número, mínimo 20]
-- **Total épicas:** [Número, mínimo 3]
-
-| Épica | ID | Historia de Usuario | Prioridad |
-|-------|----|---------------------|-----------|
-| [Épica 1] | HU-001 | [Como... quiero... para...] | Alta/Media/Baja |
-| [Épica 1] | HU-002 | [Como... quiero... para...] | Alta/Media/Baja |
-| [Épica 2] | HU-003 | [Como... quiero... para...] | Alta/Media/Baja |
 
 ---
 
