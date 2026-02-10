@@ -220,7 +220,7 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ### Backlog del Producto
 
-&gt; Diligenciado en plataforma de gestión de proyectos.
+
 
 **Enlace al backlog:** (https://github.com/users/Jd-GT/projects/2/views/2)
 
