@@ -31,11 +31,11 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 #### Sistemas de software y hardware que interactuarán con el sistema:
 
-- [Plataforma web de gestión]
-- [CRM integrado]
-- [Sistema de notificaciones]
-- [Sistemas de pago]
-- [Dispositivos móviles]
+- [Plataforma web de gestión]:Interfaz principal para administradores y personal, accesible desde PC o tablet
+- [CRM integrado]:Para seguimiento de clientes, ventas, pagos y referidos
+- [Sistema de notificaciones]:WhatsApp Business API y correo electrónico para comunicación automática con clientes y personal
+- [Sistemas de pago]:Integración con pasarelas de pago externas y registro de abonos internos
+- [Dispositivos móviles]:Clientes y personal usan smartphones para recibir notificaciones y consultar información en tiempo real
 
 
 
