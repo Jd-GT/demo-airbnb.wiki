@@ -17,7 +17,8 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 | Juan Andres Salcedo Yepes| [jasalcedoy@eafit.edu.co] | Scrum Master |
 | Andres Felipe Prieto lozano | [afprietol@eafit.edu.co] | Desarrollador  |
 | Juan David Salas | [jdsalasc@eafit.edu.co] | Desarrollador |
-| Cristian Cabarcas | [cccabarcal@eafit.edu.co] | [Rol 3] |
+| Cristian Cabarcas | [cccabarcal@eafit.edu.co] | Desarrollador |
+| Nicson Escue | [nescue@vortexbird.com] | Product Owner  |
 
 ---
 
