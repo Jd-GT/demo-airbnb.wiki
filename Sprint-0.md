@@ -324,11 +324,15 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ## Descripción de los componentes
 
-| Componente | Descripción | Función específica | Tecnologías |
-|--------------|-------------|-------------------|-------------|
-| [Componente 1] | [Breve descripción] | [Función específica] | [Lista de tecnologías] |
-| [Componente 2] | [Breve descripción] | [Función específica] | [Lista de tecnologías] |
-| [Componente 3] | [Breve descripción] | [Función específica] | [Lista de tecnologías] |
+| Entidad       | Descripción                                                                                                                                  |
+| :------------ | :------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Propiedad** | Alojamiento físico (casa, apartamento, habitación). Núcleo del inventario sobre el que se gestionan reservas y finanzas.                     |
+| **Reserva**   | Bloque temporal de una propiedad entre fechas específicas. Centraliza pagos, estados y origen (Airbnb, Booking, WhatsApp, Daniel).           |
+| **Huésped**   | Persona que realiza la estadía. Almacena contacto e identificación para comunicaciones y vouchers. Permite identificar clientes recurrentes. |
+| **Usuario**   | Administrador o Asistente con acceso al sistema. Gestiona propiedades, reservas manuales y reportes.                                         |
+| **Pago**      | Registro financiero de abonos o pagos totales de una reserva. Esencial para reemplazar el Excel de control financiero.                       |
+| **Comisión**  | Monto calculado por reservas de intermediarios (Daniel). Trackea porcentajes, valores y estado de pago.                                      |
+
 
 ---
 
