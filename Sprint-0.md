@@ -15,7 +15,7 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 | Integrante | Correo Institucional | Rol |
 |------------|---------------------|-----|
 | Nombre 1 | [email1@institucion.edu] | [Rol 1] |
-| Nombre 2 | [email2@institucion.edu] | [Rol 2] |
+| Andres Felipe Prieto lozano | [afprietol@eafit.edu.co] | Desarrollador  |
 | Juan David Salas | [jdsalasc@eafit.edu.co] | Desarrollador |
 | Cristian Cabarcas | [cccabarcal@eafit.edu.co] | [Rol 3] |
 
