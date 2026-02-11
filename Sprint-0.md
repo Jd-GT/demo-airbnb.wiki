@@ -318,8 +318,7 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ### Diagrama del dominio:
 
-![Diagrama de Clases/Entidad-Relación/Contextos Acotados](url_diagrama_dominio)
-
+<img width="1204" height="1075" alt="image" src="https://github.com/user-attachments/assets/1d7f389a-e883-43f1-8673-feb7d44e64fa" />
 ---
 
 ## Descripción de los componentes
