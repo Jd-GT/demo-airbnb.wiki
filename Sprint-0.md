@@ -518,9 +518,9 @@ Esta arquitectura centralizada y modular equilibra la necesidad de un MVP funcio
 
 **Enlace al prototipo interactivo:** https://emilamar-property-manager.vercel.app
 
-<img width="1561" height="1051" alt="image" src="https://github.com/user-attachments/assets/e0e7beea-8fd0-4e85-b32a-941fc7750e7c" />
-<img width="1561" height="1051" alt="image" src="https://github.com/user-attachments/assets/5f3956f8-862f-4b9c-a5b8-e9e8c2876865" />
-<img width="1561" height="1051" alt="image" src="https://github.com/user-attachments/assets/fb43e4bc-c166-46d1-a9d9-153681762596" />
+<img width="1561" height="800" alt="image" src="https://github.com/user-attachments/assets/e0e7beea-8fd0-4e85-b32a-941fc7750e7c" />
+<img width="1561" height="800" alt="image" src="https://github.com/user-attachments/assets/5f3956f8-862f-4b9c-a5b8-e9e8c2876865" />
+<img width="1561" height="800" alt="image" src="https://github.com/user-attachments/assets/fb43e4bc-c166-46d1-a9d9-153681762596" />
 
 
 
