@@ -121,16 +121,6 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 **Objetivo principal:** Experiencia de reserva seamless sin fricción tecnológica visible.
 ---
 
-#### 🎯 Resumen de Interacciones
-
-| Rol | Canal de Acceso | Frecuencia de Uso | Funciones Clave |
-|-----|----------------|-------------------|-----------------|
-| Administrador | Web App | Diaria/Semanal | Configuración, Reportes, Estrategia |
-| Asistente | Web App | Continua (diaria) | Operación, Calendario, Atención |
-| Huésped | Plataformas externas | Eventual (reserva) | Reserva, Pago, Comunicación |
-
----
-
 > **Nota:** El diseño prioriza que el **Huésped** mantenga su experiencia familiar en plataformas como Airbnb y Booking, mientras que el **Administrador** y **Asistente** centralizan el control operativo en una única interfaz unificada.
 
 #### Diagrama de Flujo
