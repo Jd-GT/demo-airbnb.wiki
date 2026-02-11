@@ -30,13 +30,13 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 #### Tipos de usuarios que interactuarán con el sistema:
 
-| # | Rol | Descripción | Funciones principales | Frecuencia |
-|:--:|:---|:------------|:----------------------|:-----------|
-| 1 |  **Administrador** | Propietario del negocio o persona a cargo de la operación completa | Crear propiedades, gestionar todas las reservas, configurar precios, ver reportes financieros, gestionar usuarios, trackear comisiones | Diaria |
-| 2 |  **Asistente operativo** | Personal de apoyo en gestión de reservas (si aplica) | Consultar calendario, actualizar estados de reserva, registrar reservas manuales de WhatsApp | Diaria |
-| 3 |  **Personal de aseo** | Limpiadoras de las propiedades | Recibir notificación instantánea de check-outs para limpieza | Por evento |
-| 4 |  **Cliente/Arrendatario** | Huésped que ya reservó (por cualquier canal) | Acceder a info de su reserva mediante link único (WiFi, ubicación, voucher) | 2-3 veces (confirmación, pre-check-in, post-estadía) |
-| 5 |  **Intermediario** | Gestor de clientes en Medellín que trae reservas y cobra comisión | Por definir: posiblemente solo ver calendario o crear reservas  | Semanal (para depósitos) |
+| # | Rol | Descripción | Funciones principales | 
+|:--:|:---|:------------|:----------------------|
+| 1 |  **Administrador** | Propietario del negocio o persona a cargo de la operación completa | Crear propiedades, gestionar todas las reservas, configurar precios, ver reportes financieros, gestionar usuarios, trackear comisiones | 
+| 2 |  **Asistente operativo** | Personal de apoyo en gestión de reservas (si aplica) | Consultar calendario, actualizar estados de reserva, registrar reservas manuales de WhatsApp |
+| 3 |  **Personal de aseo** | Limpiadoras de las propiedades | Recibir notificación instantánea de check-outs para limpieza | 
+| 4 |  **Cliente/Arrendatario** | Huésped que ya reservó (por cualquier canal) | Acceder a info de su reserva mediante link único (WiFi, ubicación, voucher) | 
+| 5 |  **Intermediario** | Gestor de clientes en Medellín que trae reservas y cobra comisión | Por definir: posiblemente solo ver calendario o crear reservas  | 
 
 #### Sistemas de software y hardware que interactuarán con el sistema:
 
