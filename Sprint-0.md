@@ -317,8 +317,9 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 3. **[Entidad 3]**: [Descripción de la entidad y su propósito en el dominio]
 
 ### Diagrama del dominio:
+<img width="1561" height="1051" alt="image" src="https://github.com/user-attachments/assets/f46ec147-78d4-4699-b1ca-b853fb3baebf" />
 
-<img width="1204" height="1075" alt="image" src="https://github.com/user-attachments/assets/1d7f389a-e883-43f1-8673-feb7d44e64fa" />
+
 ---
 
 ## Descripción de los componentes
