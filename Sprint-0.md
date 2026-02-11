@@ -110,11 +110,13 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 &gt; **Perfil:** Cliente final que **no accede directamente** a la plataforma principal.
 
-| Acción del Huésped | Proceso en el Sistema | Notificación |
-|-------------------|----------------------|--------------|
-| Realiza reserva en Airbnb/Booking | Sistema recibe y sincroniza automáticamente | Email/SMS a Administrador y Asistente |
-| Modifica fechas | Calendario se actualiza en tiempo real | Alerta de cambio a equipo interno |
-| Cancela reserva | Disponibilidad se libera instantáneamente | Notificación de cancelación |
+| Momento                          | Interacción                       | Contenido del mensaje                            |
+| :------------------------------- | :-------------------------------- | :----------------------------------------------- |
+| **Confirmación** (inmediato)     | Link a portal + PDF voucher       | Detalles de la reserva, dirección, contacto      |
+| **Pre-check-in** (3 días antes)  | Recordatorio + solicitud de datos | Pedir cédula/pasaporte, hora estimada de llegada |
+| **Check-in** (llegada)           | Info práctica                     | WiFi, mapa de ubicación, instrucciones de llaves |
+| **Post-estadía** (1 día después) | Encuesta de satisfacción          | Link a formulario corto, invitación a referidos  |
+
 
 **Objetivo principal:** Experiencia de reserva seamless sin fricción tecnológica visible.
 ---
