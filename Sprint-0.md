@@ -211,12 +211,58 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 ## Sección 3. User Story Mapping y Backlog del Producto
 
 ### Story Mapping
-
-&gt; Realizado en herramienta externa.
+---
 
 **Enlace:** [Ver Story Mapping en Miro/Canva](url_story_mapping)
 
 ![Captura del Story Mapping](url_imagen_story_mapping)
+
+
+## Stack Tecnológico
+
+| Capa | Tecnología | Recursos Tecnológicos |
+|------|------------|----------------------|
+| **Cliente** | Web | HTML5, CSS3, React, Tailwind CSS, React Query, Axios, Progressive Web App (PWA) |
+| **Media** | Lógica de Negocio | Python (Django REST Framework) / FastAPI / Flask |
+| | Lógica Transaccional | PostgreSQL / MySQL con ORM (Django ORM / SQLAlchemy) |
+| | Seguridad | JWT / OAuth 2.0 / Django Auth / HTTPS |
+| | Lógica Integración | REST APIs, Webhooks, iCal sync, WhatsApp Business API |
+| **Persistencia** | SQL | PostgreSQL (recomendado) / MySQL |
+| | NoSQL | Redis (cache y sesiones) / MongoDB (opcional para logs) |
+| | FileSystem | AWS S3 / Azure Blob Storage / Google Cloud Storage |
+| **Infraestructura** | Cloud Computing | AWS (EC2, RDS, S3) / Azure (App Service, SQL Database) / Google Cloud Platform |
+| | Servidores Cloud | Linux (Ubuntu/Debian) con Docker |
+| | Orquestación | Docker Compose |
+| | CI/CD | GitHub Actions / GitLab CI / Azure DevOps |
+| | Monitoreo | Sentry (errores) / CloudWatch / Application Insights |
+| **Comunicaciones** | Mensajería | WhatsApp Business API (Twilio/360Dialog) / SendGrid (Email) |
+| | Notificaciones | Firebase Cloud Messaging / OneSignal |
+
+---
+
+## Mapa de Empatía
+
+### Administrador/Propietario (Usuario Principal)
+
+| ¿Qué **PIENSA** y **SIENTE**? | ¿Qué **VE**? |
+|:------------------------------|:-------------|
+| "Necesito controlar todo desde un solo lugar" <br> "Temo perder reservas por desorganización" <br> "Quiero maximizar ingresos y reducir tiempos muertos" <br> "Me frustra revisar múltiples plataformas cada día" | Calendarios de Airbnb y Booking desactualizados <br> Mensajes de WhatsApp sin responder <br> Hojas de Excel con información dispersa <br> Propietarios exitosos usando sistemas profesionales |
+
+| ¿Qué **DICE** y **HACE**? | ¿Qué **ESCUCHA**? |
+|:--------------------------|:------------------|
+| Revisa calendarios de Airbnb/Booking diariamente <br> Contesta consultas de WhatsApp manualmente <br> Actualiza Excel de ingresos/gastos semanalmente <br> Coordina limpieza y mantenimiento por teléfono | "¿Cómo sabes si tu propiedad es rentable?" <br> "Deberías automatizar eso" <br> Clientes: "¿Está disponible del 15 al 20?" <br> Personal de limpieza: "¿Cuándo entra el siguiente huésped?" |
+
+---
+
+### Huésped (Cliente Indirecto)
+
+| ¿Qué **PIENSA** y **SIENTE**? | ¿Qué **VE**? |
+|:------------------------------|:-------------|
+| "Quiero información clara de mi reserva" <br> "Necesito el WiFi y la dirección exacta" <br> "Espero respuestas rápidas a mis preguntas" | Confirmación de Airbnb/Booking <br> Fotos atractivas de la propiedad <br> Reseñas de otros huéspedes |
+
+| ¿Qué **DICE** y **HACE**? | ¿Qué **ESCUCHA**? |
+|:--------------------------|:------------------|
+| Consulta ubicación y cómo llegar <br> Pregunta sobre servicios incluidos <br> Solicita recomendaciones locales | Amigos: "¿Cómo estuvo el alojamiento?" <br> Plataforma: "Deja una reseña" <br> Anfitrión: "Bienvenido, aquí está la info" |
 
 ---
 
@@ -231,43 +277,172 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ### Sprint 1 Planning
 
-#### Historia de Usuario: [HU-XXX] - [Título]
-
-| Campo | Detalle |
-|-------|---------|
-| **Historia** | Como [rol], quiero [funcionalidad], para [beneficio] |
-| **Estimación** | [X story points / X horas] |
-| **Responsable** | [Nombre del integrante] |
-
-**Lista de tareas:**
-- [ ] [Tarea 1]
-- [ ] [Tarea 2]
-- [ ] [Tarea 3]
-
-**Criterios de aceptación:**
-1. [Criterio 1]
-2. [Criterio 2]
-3. [Criterio 3]
+> **Nota:** Las listas de tareas son estimaciones referenciales. Durante el desarrollo pueden surgir tareas adicionales o modificarse las existentes según complejidades técnicas identificadas.
 
 ---
 
-#### Historia de Usuario: [HU-XXX] - [Título]
+#### HU-001: Registro de Propiedades
 
 | Campo | Detalle |
 |-------|---------|
-| **Historia** | Como [rol], quiero [funcionalidad], para [beneficio] |
-| **Estimación** | [X story points / X horas] |
-| **Responsable** | [Nombre del integrante] |
+| **Historia** | Como administrador, quiero registrar propiedades con su información básica, para mantener mi inventario organizado |
+| **Complejidad** | Media |
+| **Prioridad** | Alta |
 
 **Lista de tareas:**
-- [ ] [Tarea 1]
-- [ ] [Tarea 2]
-- [ ] [Tarea 3]
+- [ ] Diseñar modelo de datos Propiedad
+- [ ] Crear API REST para CRUD de propiedades
+- [ ] Implementar formulario de registro en React
+- [ ] Configurar almacenamiento de imágenes en cloud
 
 **Criterios de aceptación:**
-1. [Criterio 1]
-2. [Criterio 2]
-3. [Criterio 3]
+- El sistema permite crear propiedad con: nombre, dirección, ciudad, habitaciones, capacidad, descripción y fotos
+- Solo usuarios administrador pueden crear propiedades
+- Las imágenes se almacenan en cloud storage
+
+---
+
+#### HU-002: Integración con Airbnb (Simulada)
+
+| Campo | Detalle |
+|-------|---------|
+| **Historia** | Como administrador, quiero simular la conexión con Airbnb, para preparar la arquitectura de sincronización de reservas |
+| **Complejidad** | Alta |
+| **Prioridad** | Alta |
+| **Dependencias** | HU-001 |
+
+> **Nota técnica:** La integración directa con Airbnb/Booking requiere asociaciones oficiales. Se implementará con datos dummy pero dejando la arquitectura preparada para conectar APIs de asociados en el futuro.
+
+**Lista de tareas:**
+- [ ] Diseñar modelo IntegraciónPlataforma y Reserva
+- [ ] Crear servicio de sincronización (estructura con Celery/APScheduler)
+- [ ] Implementar importación con datos dummy de Airbnb
+- [ ] Desarrollar webhooks listener (preparado para APIs reales)
+- [ ] Crear UI para simulación de conexión
+
+**Criterios de aceptación:**
+- El sistema permite simular autenticación con Airbnb
+- Importa reservas dummy al conectar
+- La arquitectura está preparada para integraciones reales
+- Muestra estado de conexión (Simulado/Conectado/Error)
+
+---
+
+#### HU-003: Calendario Unificado
+
+| Campo | Detalle |
+|-------|---------|
+| **Historia** | Como administrador, quiero ver todas las reservas en un calendario unificado, para identificar disponibilidad rápidamente |
+| **Complejidad** | Media |
+| **Prioridad** | Alta |
+| **Dependencias** | HU-002 |
+
+**Lista de tareas:**
+- [ ] Integrar librería de calendario (FullCalendar o React Big Calendar)
+- [ ] Crear API endpoint para obtener reservas por fecha
+- [ ] Implementar filtros por propiedad
+- [ ] Agregar código de colores por origen
+- [ ] Crear modal con detalles de reserva
+
+**Criterios de aceptación:**
+- Muestra todas las reservas con colores por origen (Airbnb/Booking/Manual)
+- Permite filtrar por propiedad
+- Al clic en reserva, muestra detalles completos
+- Detecta y alerta sobre conflictos de fechas
+
+---
+
+#### HU-004: Registro Manual de Reservas
+
+| Campo | Detalle |
+|-------|---------|
+| **Historia** | Como administrador o asistente, quiero registrar reservas manuales de WhatsApp, para mantener el calendario completo |
+| **Complejidad** | Baja |
+| **Prioridad** | Media |
+| **Dependencias** | HU-003 |
+
+**Lista de tareas:**
+- [ ] Crear formulario modal de nueva reserva
+- [ ] Implementar validación de disponibilidad
+- [ ] Desarrollar endpoint POST /api/reservas/manual
+- [ ] Agregar cálculo automático de total
+
+**Criterios de aceptación:**
+- Valida disponibilidad antes de crear reserva
+- Captura: propiedad, huésped, fechas, tarifa y origen
+- Calcula total automáticamente
+- Genera ID único de reserva
+- Aparece inmediatamente en calendario
+
+---
+
+#### HU-005: Integración con Booking.com (Simulada)
+
+| Campo | Detalle |
+|-------|---------|
+| **Historia** | Como administrador, quiero simular la conexión con Booking.com, para preparar la arquitectura de sincronización |
+| **Complejidad** | Alta |
+| **Prioridad** | Alta |
+| **Dependencias** | HU-002 |
+
+> **Nota técnica:** Similar a Airbnb, se implementará con datos dummy dejando la estructura lista para APIs de asociados oficiales.
+
+**Lista de tareas:**
+- [ ] Extender modelo IntegraciónPlataforma para Booking
+- [ ] Implementar importación con datos dummy de Booking
+- [ ] Crear diferenciación visual en calendario
+- [ ] Preparar estructura para API real futura
+
+**Criterios de aceptación:**
+- Simula conexión mediante datos dummy
+- Sincroniza reservas simuladas
+- Refleja cancelaciones en el sistema
+- Arquitectura preparada para integración real
+
+---
+
+#### HU-006: Notificaciones Automáticas
+
+| Campo | Detalle |
+|-------|---------|
+| **Historia** | Como administrador, quiero que el sistema envíe notificaciones automáticas, para reducir trabajo manual de comunicación |
+| **Complejidad** | Media |
+| **Prioridad** | Media |
+| **Dependencias** | HU-004 |
+
+**Lista de tareas:**
+- [ ] Integrar servicio de email (SendGrid/AWS SES)
+- [ ] Crear sistema de plantillas de notificaciones
+- [ ] Implementar triggers automáticos por eventos
+- [ ] Desarrollar generador de vouchers PDF
+
+**Criterios de aceptación:**
+- Envía confirmación con voucher al crear reserva
+- Notifica a limpieza 2 horas antes del check-in
+- Permite personalizar plantillas de mensajes
+- Soporta WhatsApp y Email
+
+---
+
+#### HU-007: Gestión de Pagos
+
+| Campo | Detalle |
+|-------|---------|
+| **Historia** | Como administrador, quiero registrar pagos y abonos de reservas, para conocer saldos pendientes |
+| **Complejidad** | Baja |
+| **Prioridad** | Baja |
+| **Dependencias** | HU-004 |
+
+**Lista de tareas:**
+- [ ] Crear modelo Pago con relación a Reserva
+- [ ] Desarrollar endpoint para registrar pagos/abonos
+- [ ] Implementar cálculo automático de saldo pendiente
+- [ ] Crear vista de historial de pagos
+
+**Criterios de aceptación:**
+- Registra abonos parciales y pagos totales
+- Calcula saldo pendiente automáticamente
+- Muestra historial de pagos por reserva
 
 ---
 
