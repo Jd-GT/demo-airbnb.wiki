@@ -25,17 +25,29 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 #### Tipos de usuarios que interactuarán con el sistema:
 
-1. **[Administrador de propiedades]**: [Gestiona todas las propiedades, reservas y pagos,Supervisa el estado de las reservas y finanzas por propiedad,Configura reglas de precios, descuentos y programas de referidos,Recibe reportes consolidados del negocio y controla el acceso de otros usuarios]
-2. **[Cliente final (huésped o viajero)]**: [Consulta disponibilidad de alojamientos,Realiza reservas y pagos parciales o totales,Recibe notificaciones automáticas sobre su reserva (vouchers, WiFi, mensajes de bienvenida, encuestas de satisfacción),Puede participar en el programa de referidos para obtener beneficios]
-3. **[Personal de limpieza y mantenimiento]**: [Recibe notificaciones de nuevas reservas o cancelaciones,Visualiza el calendario de limpieza y mantenimiento por propiedad,Actualiza el estado de limpieza y reporta incidencias para cada alojamiento]
+| # | Rol | Descripción | Funciones principales | Frecuencia |
+|:--:|:---|:------------|:----------------------|:-----------|
+| 1 | 🏢 **Administrador** | Propietario del negocio o persona a cargo de la operación completa | Crear propiedades, gestionar todas las reservas, configurar precios, ver reportes financieros, gestionar usuarios, trackear comisiones | Diaria |
+| 2 | 👨‍💼 **Asistente operativo** | Personal de apoyo en gestión de reservas (si aplica) | Consultar calendario, actualizar estados de reserva, registrar reservas manuales de WhatsApp/Daniel | Diaria |
+| 3 | 🧹 **Personal de aseo** | Limpiadoras de las propiedades | Recibir notificación instantánea de check-outs para limpieza | Por evento |
+| 4 | 🧳 **Cliente/Arrendatario** | Huésped que ya reservó (por cualquier canal) | Acceder a info de su reserva mediante link único (WiFi, ubicación, voucher) | 2-3 veces (confirmación, pre-check-in, post-estadía) |
+| 5 | 🔗 **Intermediario** | Gestor de clientes en Medellín que trae reservas y cobra comisión | Por definir: posiblemente solo ver calendario o crear reservas  | Semanal (para depósitos) |
 
 #### Sistemas de software y hardware que interactuarán con el sistema:
 
-- [Plataforma web de gestión]:Interfaz principal para administradores y personal, accesible desde PC o tablet
-- [CRM integrado]:Para seguimiento de clientes, ventas, pagos y referidos
-- [Sistema de notificaciones]:WhatsApp Business API y correo electrónico para comunicación automática con clientes y personal
-- [Sistemas de pago]:Integración con pasarelas de pago externas y registro de abonos internos
-- [Dispositivos móviles]:Clientes y personal usan smartphones para recibir notificaciones y consultar información en tiempo real
+| Categoría | Sistema/Hardware | Función | Interacción |
+|:----------|:-----------------|:--------|:------------|
+| **Plataformas externas** | Airbnb API/iCal | Importar reservas y bloquear disponibilidad | Webhook/ical (lectura prioritaria) |
+| **Plataformas externas** | Booking.com API/iCal | Importar reservas y sincronizar calendario | Webhook/ical (lectura prioritaria) |
+| **Plataformas externas** | Google Calendar | Backup visual de reservas para administradores | Escritura (export) |
+| **Comunicaciones** | WhatsApp Business API | Envío automático de confirmaciones, recordatorios, encuestas | Envío de mensajes template |
+| **Comunicaciones** | Servicio de Email (SendGrid/AWS SES) | Vouchers PDF y notificaciones formales | Envío de emails transaccionales |
+| **Pagos** | Pasarela PSE/Nequi/Link propio | Cobro de reservas Booking y saldos pendientes | Generación de links de pago (manual por ahora) |
+| **Dispositivos** | PC/Desktop (Admin) | Gestión completa del sistema | Web app principal |
+| **Dispositivos** | Smartphone (Clientes/Personal aseo) | Recepción de notificaciones y consulta de info | Web responsive / WhatsApp |
+
+> **Nota:** Los clientes **no realizan reservas** directamente en Vortex; el sistema es de **gestión interna** con portal informativo post-reserva.
+
 
 
 
