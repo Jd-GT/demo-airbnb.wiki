@@ -42,7 +42,7 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 | **Plataformas externas** | Google Calendar | Backup visual de reservas para administradores | Escritura (export) |
 | **Comunicaciones** | WhatsApp Business API | Envío automático de confirmaciones, recordatorios, encuestas | Envío de mensajes template |
 | **Comunicaciones** | Servicio de Email (SendGrid/AWS SES) | Vouchers PDF y notificaciones formales | Envío de emails transaccionales |
-| **Pagos** | Pasarela PSE/Nequi/Link propio | Cobro de reservas Booking y saldos pendientes | Generación de links de pago (manual por ahora) |
+| **Pagos** | Pasarela PSE/Nequi/Link propio | Cobro de reservas Booking y saldos pendientes | Generación de links de pago  |
 | **Dispositivos** | PC/Desktop (Admin) | Gestión completa del sistema | Web app principal |
 | **Dispositivos** | Smartphone (Clientes/Personal aseo) | Recepción de notificaciones y consulta de info | Web responsive / WhatsApp |
 
@@ -99,8 +99,8 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 | Evento                     | Notificación                 | Contenido                                                                     |
 | :------------------------- | :--------------------------- | :---------------------------------------------------------------------------- |
-| Check-out realizado        | WhatsApp + Email instantáneo | "Checkout en \[Propiedad X]. Dirección: \[Y]. Entrega de llaves: \[Contacto]" |
-| Cancelación de última hora | WhatsApp + Email             | "Cancelación en \[Propiedad]. No requiere limpieza."                          |
+| Check-out realizado        | WhatsApp + Email instantáneo | "Checkout en propiedad" |
+| Cancelación de última hora | WhatsApp + Email             | "Cancelación en propiedad. No requiere limpieza."                          |
 
 
 
