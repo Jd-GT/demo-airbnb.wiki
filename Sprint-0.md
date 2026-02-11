@@ -1,6 +1,8 @@
 # Definición del Producto
 
 ## Emilamar Alojamientos
+<img width="1376" height="600" alt="image" src="https://github.com/user-attachments/assets/67287817-3b9e-4f56-904b-fa4ec7520034" />
+
 
 ## Sección 1. Generalidades del Proyecto
 
