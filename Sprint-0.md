@@ -16,7 +16,7 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 |------------|---------------------|-----|
 | Nombre 1 | [email1@institucion.edu] | [Rol 1] |
 | Nombre 2 | [email2@institucion.edu] | [Rol 2] |
-| Juan David Salas | [jdsalasc@eafit.edu.co] | Desarrolador |
+| Juan David Salas | [jdsalasc@eafit.edu.co] | Desarrollador |
 | Cristian Cabarcas | [cccabarcal@eafit.edu.co] | [Rol 3] |
 
 ---
