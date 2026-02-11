@@ -311,19 +311,6 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 ## Modelado del dominio
 
 ### Entidades principales:
-
-1. **[Entidad 1]**: [Descripción de la entidad y su propósito en el dominio]
-2. **[Entidad 2]**: [Descripción de la entidad y su propósito en el dominio]
-3. **[Entidad 3]**: [Descripción de la entidad y su propósito en el dominio]
-
-### Diagrama del dominio:
-<img width="1561" height="1051" alt="image" src="https://github.com/user-attachments/assets/f46ec147-78d4-4699-b1ca-b853fb3baebf" />
-
-
----
-
-## Descripción de los componentes
-
 | Entidad       | Descripción                                                                                                                                  |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Propiedad** | Alojamiento físico (casa, apartamento, habitación). Núcleo del inventario sobre el que se gestionan reservas y finanzas.                     |
@@ -332,6 +319,11 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 | **Usuario**   | Administrador o Asistente con acceso al sistema. Gestiona propiedades, reservas manuales y reportes.                                         |
 | **Pago**      | Registro financiero de abonos o pagos totales de una reserva. Esencial para reemplazar el Excel de control financiero.                       |
 | **Comisión**  | Monto calculado por reservas de intermediarios (Daniel). Trackea porcentajes, valores y estado de pago.                                      |
+
+
+### Diagrama del dominio:
+<img width="1561" height="1051" alt="image" src="https://github.com/user-attachments/assets/f46ec147-78d4-4699-b1ca-b853fb3baebf" />
+
 
 
 ---
