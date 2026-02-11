@@ -334,14 +334,10 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ## Diagrama de componentes del sistema
 
-![Diagrama de Componentes](url_diagrama_componentes)
+<img width="1147" height="423" alt="image" src="https://github.com/user-attachments/assets/2ac55df9-c837-4f15-8c0f-a54072997b32" />
 
 ### Justificación del diseño:
-
-[Explicación de por qué se eligió esta arquitectura, considerando:]
-- Tipo de aplicación ([Web/Móvil/Escritorio/Distribuida])
-- Requisitos no funcionales prioritarios ([Seguridad/Escalabilidad/Rendimiento/etc.])
-- [Otras consideraciones relevantes]
+Esta arquitectura centralizada y modular equilibra la necesidad de un MVP funcional en 4 meses con tiempo limitado de estudiantes, permitiendo escalar subsistemas individuales (ej: agregar más OTAs, cambiar proveedor de WhatsApp) sin reescribir el sistema completo.
 
 ---
 
