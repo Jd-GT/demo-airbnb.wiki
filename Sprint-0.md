@@ -32,11 +32,11 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 | # | Rol | Descripción | Funciones principales | Frecuencia |
 |:--:|:---|:------------|:----------------------|:-----------|
-| 1 | 🏢 **Administrador** | Propietario del negocio o persona a cargo de la operación completa | Crear propiedades, gestionar todas las reservas, configurar precios, ver reportes financieros, gestionar usuarios, trackear comisiones | Diaria |
-| 2 | 👨‍💼 **Asistente operativo** | Personal de apoyo en gestión de reservas (si aplica) | Consultar calendario, actualizar estados de reserva, registrar reservas manuales de WhatsApp/Daniel | Diaria |
-| 3 | 🧹 **Personal de aseo** | Limpiadoras de las propiedades | Recibir notificación instantánea de check-outs para limpieza | Por evento |
-| 4 | 🧳 **Cliente/Arrendatario** | Huésped que ya reservó (por cualquier canal) | Acceder a info de su reserva mediante link único (WiFi, ubicación, voucher) | 2-3 veces (confirmación, pre-check-in, post-estadía) |
-| 5 | 🔗 **Intermediario** | Gestor de clientes en Medellín que trae reservas y cobra comisión | Por definir: posiblemente solo ver calendario o crear reservas  | Semanal (para depósitos) |
+| 1 |  **Administrador** | Propietario del negocio o persona a cargo de la operación completa | Crear propiedades, gestionar todas las reservas, configurar precios, ver reportes financieros, gestionar usuarios, trackear comisiones | Diaria |
+| 2 |  **Asistente operativo** | Personal de apoyo en gestión de reservas (si aplica) | Consultar calendario, actualizar estados de reserva, registrar reservas manuales de WhatsApp/Daniel | Diaria |
+| 3 |  **Personal de aseo** | Limpiadoras de las propiedades | Recibir notificación instantánea de check-outs para limpieza | Por evento |
+| 4 |  **Cliente/Arrendatario** | Huésped que ya reservó (por cualquier canal) | Acceder a info de su reserva mediante link único (WiFi, ubicación, voucher) | 2-3 veces (confirmación, pre-check-in, post-estadía) |
+| 5 |  **Intermediario** | Gestor de clientes en Medellín que trae reservas y cobra comisión | Por definir: posiblemente solo ver calendario o crear reservas  | Semanal (para depósitos) |
 
 #### Sistemas de software y hardware que interactuarán con el sistema:
 
@@ -70,20 +70,20 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ---
 
-#### 👤 Tipos de Usuarios
+####  Tipos de Usuarios
 
 | Rol | Descripción | Nivel de Interacción | Canal |
 |-----|-------------|---------------------|-------|
-| 🏢 **Administrador** | Gestor principal con control total de propiedades, finanzas y configuración | Directo - Web app | PC/Desktop |
-| 👨‍💼 **Asistente operativo** | Apoyo en registro de reservas manuales y operación diaria | Directo - Web app | PC/Desktop |
-| 🧹 **Personal de aseo** | Recibe alertas de limpieza post-checkout | Notificación - WhatsApp/Email | Smartphone |
-| 🧳 **Cliente/Arrendatario** | Consulta info de su reserva ya realizada | Portal web - Link único | Smartphone/PC |
+|  **Administrador** | Gestor principal con control total de propiedades, finanzas y configuración | Directo - Web app | PC/Desktop |
+|  **Asistente operativo** | Apoyo en registro de reservas manuales y operación diaria | Directo - Web app | PC/Desktop |
+|  **Personal de aseo** | Recibe alertas de limpieza post-checkout | Notificación - WhatsApp/Email | Smartphone |
+|  **Cliente/Arrendatario** | Consulta info de su reserva ya realizada | Portal web - Link único | Smartphone/PC |
 
 ---
 
-#### 🔄 Flujos de Interacción por Rol
+####  Flujos de Interacción por Rol
 
-##### 🏢 Administrador / Propietario
+#####  Administrador / Propietario
 
 &gt; **Perfil:** Usuario con permisos completos de configuración y supervisión.
 
@@ -99,7 +99,7 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ---
 
-##### 🧹 Personal de Aseo
+#####  Personal de Aseo
 &gt; **Perfil:** Limpiadoras de las propiedades. Sin acceso al sistema, solo notificaciones.
 
 | Evento                     | Notificación                 | Contenido                                                                     |
@@ -111,7 +111,7 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ---
 
-##### 🧳 Huésped (Interacción Indirecta)
+#####  Huésped (Interacción Indirecta)
 
 &gt; **Perfil:** Cliente final que **no accede directamente** a la plataforma principal.
 
@@ -139,7 +139,7 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ---
 
-#### 🏠 Conceptos del Negocio
+####  Conceptos del Negocio
 
 | Término | Definición | Contexto de uso |
 |:--------|:-----------|:----------------|
@@ -149,7 +149,7 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ---
 
-#### ⚙️ Funcionalidades del Sistema
+####  Funcionalidades del Sistema
 
 | Término | Definición | Beneficio |
 |:--------|:-----------|:----------|
@@ -158,7 +158,7 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ---
 
-#### ⚠️ Situaciones Operativas
+####  Situaciones Operativas
 
 | Término | Definición | Prevención/Resolución |
 |:--------|:-----------|:----------------------|
@@ -166,7 +166,7 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ---
 
-#### 🔗 Integraciones
+####  Integraciones
 
 | Término | Definición | Ejemplos |
 |:--------|:-----------|:---------|
@@ -174,7 +174,7 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ---
 
-#### 🚀 Metodología de Desarrollo
+####  Metodología de Desarrollo
 
 | Término | Definición | Alcance en el proyecto |
 |:--------|:-----------|:-----------------------|
@@ -530,26 +530,6 @@ Esta arquitectura centralizada y modular equilibra la necesidad de un MVP funcio
 
 ## Prueba de prototipo
 
-### Información de la sesión:
 
-| Campo | Detalle |
-|-------|---------|
-| **Fecha** | [Fecha de la sesión] |
-| **Participantes** | [Usuarios que probaron el prototipo] |
-| **Moderador** | [Quién dirigió la prueba] |
-
-### Casos de prueba:
-
-| ID | Caso de prueba | Resultado | Observaciones |
-|----|----------------|-----------|---------------|
-| CP-001 | [Descripción del flujo a probar] | ✅ Aceptado / ❌ Rechazado | [Notas] |
-| CP-002 | [Descripción del flujo a probar] | ✅ Aceptado / ❌ Rechazado | [Notas] |
-| CP-003 | [Descripción del flujo a probar] | ✅ Aceptado / ❌ Rechazado | [Notas] |
-
-### Resultado general:
-
-- **¿El usuario aceptó el diseño?** [Sí / No / Con modificaciones]
-- **Feedback principal:** [Resumen de los comentarios más importantes]
-- **Ajustes solicitados:** [Lista de cambios a realizar]
 
 ---
