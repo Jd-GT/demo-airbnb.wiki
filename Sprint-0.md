@@ -213,11 +213,6 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 ### Story Mapping
 ---
 
-**Enlace:** [Ver Story Mapping en Miro/Canva](url_story_mapping)
-
-![Captura del Story Mapping](url_imagen_story_mapping)
-
-
 ## Stack Tecnológico
 
 | Capa | Tecnología | Recursos Tecnológicos |
