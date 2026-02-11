@@ -67,11 +67,12 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 #### 👤 Tipos de Usuarios
 
-| Rol | Descripción | Nivel de Interacción |
-|-----|-------------|---------------------|
-| 🏢 **Administrador / Propietario** | Gestor principal del sistema con control total | Directo - Plataforma principal |
-| 👨‍💼 **Asistente de Gestión** | Operador encargado del día a día operativo | Directo - Plataforma principal |
-| 🧳 **Huésped** | Cliente final que realiza reservas | Indirecto - Vía plataformas externas |
+| Rol | Descripción | Nivel de Interacción | Canal |
+|-----|-------------|---------------------|-------|
+| 🏢 **Administrador** | Gestor principal con control total de propiedades, finanzas y configuración | Directo - Web app | PC/Desktop |
+| 👨‍💼 **Asistente operativo** | Apoyo en registro de reservas manuales y operación diaria | Directo - Web app | PC/Desktop |
+| 🧹 **Personal de aseo** | Recibe alertas de limpieza post-checkout | Notificación - WhatsApp/Email | Smartphone |
+| 🧳 **Cliente/Arrendatario** | Consulta info de su reserva ya realizada | Portal web - Link único | Smartphone/PC |
 
 ---
 
