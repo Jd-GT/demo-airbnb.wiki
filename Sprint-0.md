@@ -33,7 +33,7 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 | # | Rol | Descripción | Funciones principales | Frecuencia |
 |:--:|:---|:------------|:----------------------|:-----------|
 | 1 |  **Administrador** | Propietario del negocio o persona a cargo de la operación completa | Crear propiedades, gestionar todas las reservas, configurar precios, ver reportes financieros, gestionar usuarios, trackear comisiones | Diaria |
-| 2 |  **Asistente operativo** | Personal de apoyo en gestión de reservas (si aplica) | Consultar calendario, actualizar estados de reserva, registrar reservas manuales de WhatsApp/Daniel | Diaria |
+| 2 |  **Asistente operativo** | Personal de apoyo en gestión de reservas (si aplica) | Consultar calendario, actualizar estados de reserva, registrar reservas manuales de WhatsApp | Diaria |
 | 3 |  **Personal de aseo** | Limpiadoras de las propiedades | Recibir notificación instantánea de check-outs para limpieza | Por evento |
 | 4 |  **Cliente/Arrendatario** | Huésped que ya reservó (por cualquier canal) | Acceder a info de su reserva mediante link único (WiFi, ubicación, voucher) | 2-3 veces (confirmación, pre-check-in, post-estadía) |
 | 5 |  **Intermediario** | Gestor de clientes en Medellín que trae reservas y cobra comisión | Por definir: posiblemente solo ver calendario o crear reservas  | Semanal (para depósitos) |
@@ -489,11 +489,11 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 | Entidad       | Descripción                                                                                                                                  |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Propiedad** | Alojamiento físico (casa, apartamento, habitación). Núcleo del inventario sobre el que se gestionan reservas y finanzas.                     |
-| **Reserva**   | Bloque temporal de una propiedad entre fechas específicas. Centraliza pagos, estados y origen (Airbnb, Booking, WhatsApp, Daniel).           |
+| **Reserva**   | Bloque temporal de una propiedad entre fechas específicas. Centraliza pagos, estados y origen (Airbnb, Booking, WhatsApp).           |
 | **Huésped**   | Persona que realiza la estadía. Almacena contacto e identificación para comunicaciones y vouchers. Permite identificar clientes recurrentes. |
 | **Usuario**   | Administrador o Asistente con acceso al sistema. Gestiona propiedades, reservas manuales y reportes.                                         |
 | **Pago**      | Registro financiero de abonos o pagos totales de una reserva. Esencial para reemplazar el Excel de control financiero.                       |
-| **Comisión**  | Monto calculado por reservas de intermediarios (Daniel). Trackea porcentajes, valores y estado de pago.                                      |
+| **Comisión**  | Monto calculado por reservas de intermediarios. Trackea porcentajes, valores y estado de pago.                                      |
 
 
 ### Diagrama del dominio:
