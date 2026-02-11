@@ -94,18 +94,15 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ---
 
-##### 👨‍💼 Asistente de Gestión
+##### 🧹 Personal de Aseo
+&gt; **Perfil:** Limpiadoras de las propiedades. Sin acceso al sistema, solo notificaciones.
 
-&gt; **Perfil:** Usuario operativo enfocado en la ejecución diaria.
+| Evento                     | Notificación                 | Contenido                                                                     |
+| :------------------------- | :--------------------------- | :---------------------------------------------------------------------------- |
+| Check-out realizado        | WhatsApp + Email instantáneo | "Checkout en \[Propiedad X]. Dirección: \[Y]. Entrega de llaves: \[Contacto]" |
+| Cancelación de última hora | WhatsApp + Email             | "Cancelación en \[Propiedad]. No requiere limpieza."                          |
 
-| Paso | Acción | Resultado |
-|:----:|--------|-----------|
-| 1 | **Consulta calendario** | Visión actualizada de reservas entrantes y salientes |
-| 2 | **Actualiza estados** | Modificación de estados: confirmada, check-in, check-out, cancelada |
-| 3 | **Registra reservas manuales** | Ingreso de reservas telefónicas o walk-in |
-| 4 | **Gestiona cambios** | Modificaciones de fechas, huéspedes o cancelaciones |
 
-**Objetivo principal:** Asegurar una operación fluida y atención oportuna a huéspedes.
 
 ---
 
