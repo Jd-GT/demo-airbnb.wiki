@@ -12,12 +12,12 @@ Como solución, se propone el desarrollo de una plataforma centralizada de admin
 
 ### Personas y roles del proyecto
 
-| Integrante | Correo Institucional | Foto | Rol |
-|------------|---------------------|------|-----|
-| Nombre 1 | [email1@institucion.edu] | ![Foto 1](url_foto_1) | [Rol 1] |
-| Nombre 2 | [email2@institucion.edu] | ![Foto 2](url_foto_2) | [Rol 2] |
-| Juan David Salas | [jdsalasc@eafit.edu.co] | ![Foto 3](url_foto_3) | [Rol 3] |
-| Cristian Cabarcas | [cccabarcal@eafit.edu.co] | ![Foto 3](url_foto_3) | [Rol 3] |
+| Integrante | Correo Institucional | Rol |
+|------------|---------------------|-----|
+| Nombre 1 | [email1@institucion.edu] | [Rol 1] |
+| Nombre 2 | [email2@institucion.edu] | [Rol 2] |
+| Juan David Salas | [jdsalasc@eafit.edu.co] | Desarrolador |
+| Cristian Cabarcas | [cccabarcal@eafit.edu.co] | [Rol 3] |
 
 ---
 
