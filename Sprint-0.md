@@ -222,12 +222,12 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 | Capa | Tecnología | Recursos Tecnológicos |
 |------|------------|----------------------|
-| **Cliente** | Web | HTML5, CSS3, React, Tailwind CSS, React Query, Axios, Progressive Web App (PWA) |
-| **Media** | Lógica de Negocio | Python (Django REST Framework) / FastAPI / Flask |
-| | Lógica Transaccional | PostgreSQL / MySQL con ORM (Django ORM / SQLAlchemy) |
-| | Seguridad | JWT / OAuth 2.0 / Django Auth / HTTPS |
+| **Cliente** | Web | Next.js, Tailwind CSS, React Query |
+| **Media** | Lógica de Negocio | Python (Django REST Framework) |
+| | Lógica Transaccional | PostgreSQL / MySQL con ORM (Django ORM) |
+| | Seguridad | Auth 2.0  |
 | | Lógica Integración | REST APIs, Webhooks, iCal sync, WhatsApp Business API |
-| **Persistencia** | SQL | PostgreSQL (recomendado) / MySQL |
+| **Persistencia** | PostgreSQL (recomendado) / MySQL |
 | | NoSQL | Redis (cache y sesiones) / MongoDB (opcional para logs) |
 | | FileSystem | AWS S3 / Azure Blob Storage / Google Cloud Storage |
 | **Infraestructura** | Cloud Computing | AWS (EC2, RDS, S3) / Azure (App Service, SQL Database) / Google Cloud Platform |
