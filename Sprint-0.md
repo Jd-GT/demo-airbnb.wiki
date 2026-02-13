@@ -279,7 +279,6 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 > **Nota:** Las listas de tareas son estimaciones referenciales. Durante el desarrollo pueden surgir tareas adicionales o modificarse las existentes según complejidades técnicas identificadas.
 
----
 
 #### Kanban Board 
 https://www.notion.so/306fbb450bf8808c89adf162e19c3705?v=306fbb450bf881d08b5d000c1a257a96&source=copy_link
