@@ -217,6 +217,8 @@ Descripción textual y diagramática de cómo **cada tipo de usuario** interact�
 
 ### Story Mapping
 ---
+<img width="3723" height="1690" alt="User_Story_Mapping (1)" src="https://github.com/user-attachments/assets/ef990aa8-1261-4817-9964-2b0007da474e" />
+
 
 ## Stack Tecnológico
 
