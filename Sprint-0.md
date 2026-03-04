@@ -3,14 +3,6 @@
 ## Emilamar Alojamientos
 <img width="1376" height="600" alt="image" src="https://github.com/user-attachments/assets/67287817-3b9e-4f56-904b-fa4ec7520034" />
 
-```mermaid
-pie title Métodos de Gestión Usados en Colombia (Operadores sin PMS dedicado, ~2024)
-    "Excel / Google Sheets" : 42
-    "Calendarios nativos Airbnb/Booking" : 30
-    "WhatsApp Business (gestión manual)" : 20
-    "Herramientas genéricas (Notion, Airtable)" : 5
-    "Combinación email + tabla manual" : 3
-```
 ## Sección 1. Generalidades del Proyecto
 
 ### Descripción del problema y su solución software
