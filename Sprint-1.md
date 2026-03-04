@@ -90,3 +90,219 @@ A su vez, la **competencia indirecta** sigue siendo el "status quo": hojas de c�
 **Objetivos a Largo Plazo (3 a 5 años):**
 - **Consolidación de Marca y Mercado:** Alcanzar una participación del 10% en el mercado de software para property managers medianos en Latinoamérica, logrando una cartera activa de más de 500 empresas de administración de propiedades.
 - **Internacionalización y Ecosistema Integral:** Expandir la fuerza de ventas hacia México, Chile y España, y evolucionar la plataforma de un simple PMS a un ecosistema y marketplace en donde intermediarios (comisionistas), inversionistas inmobiliarios y anfitriones interactúan fluidamente en la misma plataforma SaaS.
+
+# 3. Análisis del Mercado
+### Sistema de Gestión de Propiedades Vacacionales (PMS SaaS) — Mercado de Short-Term Rentals
+
+---
+
+## 3.1 Investigación de Mercado
+
+### Contexto Global
+
+El mercado global de software para gestión de propiedades (Property Management Software) es uno de los segmentos tecnológicos de mayor crecimiento en el sector inmobiliario. Según múltiples firmas de investigación, el mercado fue valorado entre **USD 3,6 y 6,1 mil millones en 2024–2025**, con proyecciones que lo llevan entre **USD 5,9 y 13,2 mil millones para 2032**, creciendo a un CAGR de entre **6,4% y 10,1% anual**. Este crecimiento está impulsado por:
+
+- La rápida adopción de soluciones en la nube (SaaS/Cloud), que representaron el **61–72% del mercado en 2025**.
+- La digitalización acelerada del sector inmobiliario post-pandemia.
+- La integración de inteligencia artificial (IA) para automatización de tareas como comunicación con huéspedes, precios dinámicos y mantenimiento predictivo.
+- La expansión del segmento residencial y de short-term rentals (STR), que lidera con el **58–66% del mercado**.
+- El crecimiento de plataformas OTA (Online Travel Agencies) como Airbnb y Booking.com, que obliga a los administradores a buscar herramientas de channel management integradas.
+
+Norteamérica domina el mercado global con una participación del **39–46%** en 2024–2025. Sin embargo, **Asia Pacífico y América Latina son las regiones de más rápido crecimiento**, con CAGRs proyectados de 12–13% para el período 2025–2031.
+
+### Contexto Colombia y América Latina
+
+Colombia se ha consolidado como uno de los mercados de alquileres temporales más dinámicos de la región:
+
+- En 2023, Colombia generó **USD 436 millones** en ingresos por short-term rentals, posicionándose como el **tercer país de América Latina** con mayor facturación en este segmento, por detrás de Brasil y México.
+- El mercado colombiano registró un crecimiento del **19,6% en ingresos** en 2023, con aproximadamente **85.000 propiedades** listadas en plataformas digitales.
+- Las viviendas turísticas inscritas en el Registro Nacional de Turismo (RNT) crecieron un **380% entre 2022 y 2024**, evidenciando una formalización acelerada del sector.
+- Las ciudades líderes son **Medellín, Cartagena, Bogotá, Santa Marta y San Andrés**. Medellín, Bogotá y Cartagena concentran el **46% de la oferta nacional** de rentas cortas.
+- San Andrés tiene la mayor concentración proporcional del país: **98,3 propiedades listadas por cada 1.000 viviendas**, la más alta del país.
+- Cartagena lidera en ingresos: mercados como Cartagena, Islas del Rosario y Santa Fe de Antioquia superan los **$100 millones COP promedio por inmueble al año**.
+- Las tarifas en plataformas como Airbnb crecieron un **16,9% entre 2022 y 2024**, con Medellín (+33,1%) y Cartagena (+13,7%) como líderes del incremento.
+- En 2024, Airbnb estimó que su actividad generó un **impacto económico de más de 10,6 billones de pesos** en Colombia y apoyó más de **215.000 empleos**.
+
+### Tendencias del Mercado
+
+- **Profesionalización del anfitrión**: Cada vez más gestores administran carteras de 5 a 50+ propiedades, requiriendo herramientas de automatización y control centralizado.
+- **Independización de OTAs**: Los administradores buscan crear canales de venta directa para reducir las comisiones de Airbnb (3%) y Booking.com (15–20%).
+- **Adopción de tecnología PropTech**: El uso de PMS en Colombia es aún incipiente; la mayoría de operadores medianos sigue usando hojas de cálculo o la gestión nativa de las plataformas.
+- **Formalización regulatoria**: El crecimiento del RNT y las presiones regulatorias del gobierno colombiano incentivan la adopción de sistemas de gestión que faciliten el cumplimiento normativo (Ley 2068 de 2020).
+- **WhatsApp como canal de venta dominante en LATAM**: A diferencia de otros mercados, en Colombia y América Latina, WhatsApp es un canal de conversión de reservas crítico, lo que diferencia las necesidades de los operadores latinoamericanos frente a sus pares en EE.UU. o Europa.
+
+---
+
+## 3.2 Segmentación del Mercado
+
+El mercado objetivo se puede segmentar en tres dimensiones principales:
+
+### Por Tamaño del Operador
+
+| Segmento | Descripción | Necesidad tecnológica |
+|---|---|---|
+| **Micro-anfitrión** | 1–3 propiedades, gestión personal | Herramientas básicas de calendario y sincronización |
+| **Anfitrión en crecimiento** | 4–20 propiedades, equipo pequeño | PMS accesible, channel manager, automatización básica |
+| **Property Manager profesional** | 20–100 propiedades, operación estructurada | PMS completo, finanzas por centro de costo, CRM, reportes |
+| **Empresa de gestión inmobiliaria** | 100+ propiedades, múltiples clientes/propietarios | ERP-like, white-label, multi-tenant, API-First |
+
+**Nuestro foco principal:** anfitriones en crecimiento y property managers profesionales (segmentos 2 y 3), que representan el mayor dolor operativo y la mayor disposición a pagar por soluciones SaaS asequibles.
+
+### Por Geografía
+
+| Prioridad | Mercado | Justificación |
+|---|---|---|
+| **Fase 1** | Cartagena, San Andrés | Alta densidad de STR, primer cliente piloto, alta facturación promedio por propiedad |
+| **Fase 2** | Medellín, Bogotá, Santa Marta | Ciudades con mayor volumen de oferta; Medellín en top global de Airbnb |
+| **Fase 3** | Colombia nacional | Expansión a mercados secundarios: Eje Cafetero, Boyacá, Costa Pacífica |
+| **Fase 4** | América Latina | México, Chile, España — mercados con similar perfil cultural y digital |
+
+### Por Perfil Psicográfico
+
+- **El operador abrumado**: Administra 5–15 propiedades con Excel y WhatsApp. Siente el caos operativo a diario. Quiere orden, no más tecnología compleja.
+- **El empresario escalando**: Ya tiene procesos, pero necesita visibilidad financiera real (P&L por propiedad), automatización de check-in/out y reportes para sus inversores o propietarios.
+- **El diferenciador de marca**: Quiere dejar de depender solo de Airbnb y crear su propio portal de reservas directas con su identidad corporativa.
+
+---
+
+## 3.3 Clientes Objetivo
+
+### Perfil del Buyer Persona Principal
+
+**Nombre ficticio:** Diego Martínez — *"El Property Manager Profesional"*
+
+- **Rol:** Gerente de operaciones / fundador de empresa de gestión vacacional
+- **Edad:** 32–50 años
+- **Ubicación:** Cartagena, San Andrés o Medellín, Colombia
+- **Portafolio:** 8–40 propiedades bajo administración (apartamentos, casas de playa, fincas)
+- **Canales de venta actuales:** Airbnb, Booking.com, WhatsApp, Venta directa informal
+- **Herramientas actuales:** Excel/Google Sheets, calendarios nativos de Airbnb, WhatsApp Business
+- **Dolores principales:**
+  - Riesgo constante de double-booking entre canales
+  - No tiene visibilidad en tiempo real de ingresos vs. gastos por propiedad
+  - Pierde tiempo en tareas repetitivas: envío de instrucciones, cobros, asignación de limpieza
+  - No puede escalar porque todo depende de su memoria y disponibilidad
+  - Las soluciones como Guesty o Hostaway le cobran comisión por cada reserva, castigando su margen
+- **Motivaciones:**
+  - Profesionalizar su marca ante propietarios e inversionistas
+  - Tener un portal propio de reservas directas (white-label)
+  - Reducir el tiempo operativo para enfocarse en crecer su portafolio
+  - Controlar la rentabilidad real de cada propiedad mes a mes
+
+### Criterios de Compra
+
+- **Precio predecible** sin comisiones por reserva
+- **Facilidad de uso** — no quiere pasar semanas en onboarding
+- **Integración real con Airbnb, Booking y WhatsApp**
+- **Soporte en español** y cercanía cultural
+- **Personalización de marca** (portal para sus huéspedes)
+
+---
+
+## 3.4 Análisis de Competencia
+
+---
+
+### COMPETENCIA DIRECTA — Software PMS para Short-Term Rentals
+
+#### Mapa de Cuotas de Mercado Global (STR/Vacation Rental PMS)
+
+```mermaid
+pie title Participación de Mercado Global — PMS Short-Term Rentals (2024-2025)
+    "Guesty" : 22
+    "Hostaway" : 19
+    "Lodgify" : 16
+    "Smoobu" : 10
+    "Hostfully" : 8
+    "iGMS / Turno" : 7
+    "Otros (Escapia, Tokeet, Beds24, etc.)" : 18
+```
+
+> **Nota metodológica:** Las cuotas de mercado de PMS para STR no son reportadas públicamente como un único mercado consolidado. Los porcentajes anteriores son estimaciones basadas en rankings de adopción por plataformas como Capterra, G2, AirDNA y reportes de industria (2024–2025). Reflejan presencia relativa, no ingresos absolutos.
+
+---
+
+#### Mapa de Presencia en Colombia (PMS Short-Term Rentals)
+
+```mermaid
+pie title Presencia en Colombia — PMS para Alquileres Vacacionales (2025)
+    "Lodgify (más usado en Col.)" : 28
+    "Smoobu" : 20
+    "Hostaway" : 15
+    "Loggro Alojamientos (local)" : 12
+    "MiniHotel PMS (local/regional)" : 10
+    "Guesty" : 8
+    "Otros (Cloudbeds, Tokeet, etc.)" : 7
+```
+
+> **Nota:** En Colombia, Lodgify y Smoobu dominan el segmento de pequeños y medianos operadores vacacionales por su relación precio-accesibilidad y disponibilidad en español. Loggro y MiniHotel son soluciones con fuerte presencia local por su adaptación a normativa colombiana (DIAN, RNT). Guesty y Hostaway están presentes pero son percibidas como caras para el mercado colombiano típico.
+
+---
+
+#### Tabla de Fortalezas y Debilidades — Competidores Directos
+
+| Empresa | Origen | Enfoque | Fortalezas | Debilidades |
+|---|---|---|---|---|
+| **Guesty** | Israel/EE.UU. | Grandes operadores (10–1000+ props) | Plataforma más completa del mercado, +250 ingenieros en R&D, automatización avanzada, marca reconocida globalmente, integraciones nativas con 100+ canales | Precio muy elevado (comisión por reserva + tarifa fija), soporte lento para clientes pequeños, curva de aprendizaje alta, no adaptado a LATAM |
+| **Hostaway** | Finlandia/Canadá | Medianos y grandes (10–500+ props) | Excelente channel manager, gran marketplace de integraciones, onboarding sólido, 97% satisfacción reportada | Precio basado en cotización personalizada (sin transparencia), herramientas avanzadas son add-ons pagos, no muy conocido en Colombia |
+| **Lodgify** | España | Pequeños/medianos con foco en web directa | Interfaz muy amigable, constructor de sitios web + motor de reservas integrado, disponible en español, precio escalonado accesible | Channel manager menos robusto que competidores, analítica limitada, transacciones con 1,9% de comisión en plan básico, soporte solo en niveles premium |
+| **Smoobu** | Alemania | Micro y pequeños anfitriones (1–20 props) | Precio transparente y asequible (desde ~$26 USD/mes), sin comisiones por reserva, soporte telefónico, todo en uno, fácil de usar | No escala bien más allá de 20 propiedades, funcionalidades avanzadas limitadas (sin P&L real, sin multi-tenant), reportes básicos, no adaptado para administradores con múltiples clientes/propietarios |
+| **Hostfully** | EE.UU. | Pequeños/medianos con foco en CRM | Buena automatización de guest experience, portal de propietarios, marca personalizable en algunos tiers | Menor presencia en LATAM, soporte en inglés principalmente, precio medio-alto |
+| **iGMS / Turno** | Canadá | Automatización multi-plataforma | Fuerte en automatización de mensajes y coordinación de limpieza | Funcionalidades limitadas en finanzas y reportes, no es un PMS completo |
+| **Loggro Alojamientos** | Colombia | Hoteles y alojamientos locales | 100% local, integración con DIAN (facturación electrónica), conocimiento normativo colombiano, soporte local | Orientado más a hoteles formales que a STR, menor integración con Airbnb/Booking, menos funciones de channel manager |
+| **MiniHotel PMS** | Argentina/Colombia | Hoteles pequeños y renta temporal | Cumple normativa colombiana (TRA, DIAN), integra MercadoPago y Stripe, precio accesible para el mercado | Diseño más orientado a hotelería tradicional, menor foco en la experiencia de marca blanca para STR |
+
+---
+
+### COMPETENCIA INDIRECTA — Herramientas Genéricas y Status Quo
+
+#### Mapa de Presencia Global — Competencia Indirecta
+
+```mermaid
+pie title Métodos de Gestión Indirectos Usados Globalmente (Operadores sin PMS dedicado)
+    "Excel / Google Sheets" : 38
+    "Calendarios nativos Airbnb/Booking" : 28
+    "WhatsApp + gestión manual" : 18
+    "Herramientas genéricas (Notion, Trello, Airtable)" : 10
+    "Email y hojas de cálculo combinadas" : 6
+```
+
+#### Mapa de Presencia en Colombia — Competencia Indirecta
+
+```mermaid
+pie title Métodos de Gestión Usados en Colombia (Operadores sin PMS dedicado, ~2024)
+    "Excel / Google Sheets" : 42
+    "Calendarios nativos Airbnb/Booking" : 30
+    "WhatsApp Business (gestión manual)" : 20
+    "Herramientas genéricas (Notion, Airtable)" : 5
+    "Combinación email + tabla manual" : 3
+```
+
+> **Nota:** En Colombia, la altísima penetración de WhatsApp como canal de comunicación y ventas hace que la gestión vía WhatsApp + Excel sea la solución más usada por operadores medianos. Esta es, de hecho, la mayor competencia indirecta: el *status quo* que nuestro producto debe reemplazar.
+
+---
+
+#### Tabla de Fortalezas y Debilidades — Competidores Indirectos
+
+| Herramienta | Tipo | Fortalezas | Debilidades |
+|---|---|---|---|
+| **Excel / Google Sheets** | Hoja de cálculo | Costo cero (o mínimo), flexible, familiar para todos los niveles de usuario, personalizable | No actualiza calendarios en tiempo real, alto riesgo de double-booking, no escala con el volumen, errores humanos frecuentes, sin analítica automática, requiere trabajo manual constante |
+| **Calendarios nativos de Airbnb/Booking** | Panel OTA | Gratuito, directamente integrado con la plataforma, fácil de usar para 1–2 propiedades | Solo cubre una plataforma a la vez, sin consolidación de datos, sin finanzas, sin gestión de staff, dependencia total de la OTA y sus algoritmos/comisiones |
+| **WhatsApp Business** | Mensajería | Omnipresente en Colombia, canal preferido por huéspedes, bajo costo, permite envío de documentos e instrucciones | No tiene funciones de reserva ni calendario, gestión 100% manual, imposible de escalar con muchas propiedades simultáneas, sin trazabilidad financiera |
+| **Notion / Airtable** | Herramientas de productividad | Flexibles, bases de datos relacionales, interfaces atractivas, colaboración en equipo | No tienen integraciones nativas con OTAs, no bloquean calendarios en tiempo real, no calculan precios dinámicos, requieren configuración técnica avanzada, sin soporte especializado en hospitalidad |
+| **Google Calendar** | Calendario digital | Gratuito, fácil de compartir con el equipo, sincronizable por iCal | Solo gestiona fechas, sin ninguna lógica de negocio (precios, datos de huéspedes, cobros, reportes), no evita double-bookings automáticamente |
+| **Email + tabla manual** | Comunicación tradicional | Universal, sin costo adicional, fácil de entender | Completamente manual, lento, sin automatización, imposible de escalar, alto riesgo de errores y pérdida de información |
+
+---
+
+## Resumen de Posicionamiento Competitivo
+
+Nuestro PMS SaaS multi-tenant se posiciona en el espacio donde la competencia directa internacional resulta demasiado costosa o compleja, y donde las herramientas indirectas ya no son suficientes para un operador en crecimiento:
+
+- **vs. Guesty/Hostaway:** Mismas capacidades core, a una fracción del precio. Sin comisiones por reserva. Con soporte en español y entendimiento del mercado colombiano y latinoamericano (WhatsApp nativo, normativa local).
+- **vs. Lodgify/Smoobu:** Más robusto en finanzas por centro de costo, más orientado a operadores con múltiples clientes/propietarios, arquitectura multi-tenant que permite escalar sin costos proporcionales.
+- **vs. Excel/WhatsApp:** Automatización real de operaciones, eliminación del riesgo de double-booking, visibilidad financiera en tiempo real y profesionalización de la marca ante el huésped final.
+- **vs. Loggro/MiniHotel:** Mayor foco en el canal STR moderno (Airbnb, Booking, WhatsApp), arquitectura más moderna (API-First, cloud-native), experiencia de marca blanca para el property manager.
+
+---
+*Documento preparado para el Plan de Negocios — Consultora PropTech (EAFIT, 2026)*
