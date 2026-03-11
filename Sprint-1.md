@@ -304,5 +304,110 @@ Nuestro PMS SaaS multi-tenant se posiciona en el espacio donde la competencia di
 - **vs. Excel/WhatsApp:** Automatización real de operaciones, eliminación del riesgo de double-booking, visibilidad financiera en tiempo real y profesionalización de la marca ante el huésped final.
 - **vs. Loggro/MiniHotel:** Mayor foco en el canal STR moderno (Airbnb, Booking, WhatsApp), arquitectura más moderna (API-First, cloud-native), experiencia de marca blanca para el property manager.
 
+# 4. Producto o Servicio
+
+## 4.1 Descripción del Producto/Servicio
+
+**¿Qué es y para quién está diseñado?**
+
+Nuestro producto es un **Sistema de Gestión de Propiedades Vacacionales (PMS) bajo modelo SaaS multi-tenant**, diseñado específicamente para property managers y anfitriones profesionales en Latinoamérica que administran entre 4 y 100 propiedades de corto plazo. La plataforma centraliza en un solo ecosistema digital todo lo que hoy estos operadores resuelven con hojas de cálculo, WhatsApp y los paneles nativos de Airbnb o Booking.com.
+
+**¿Qué problema atiende?**
+
+El problema central es la **descentralización operativa y financiera**: los administradores no tienen visibilidad en tiempo real de su inventario de fechas, sus ingresos por propiedad ni el desempeño de sus canales de venta. Esto genera riesgo constante de doble reserva (*double-booking*), pérdida de tiempo en tareas repetitivas (instrucciones al huésped, asignación de limpieza, cobros manuales) e imposibilidad de escalar sin contratar más personal. A su vez, las soluciones existentes en el mercado son excesivamente costosas por su modelo de cobro por reserva.
+
+**Funcionalidades esenciales del producto:**
+
+- **Motor de reservas y calendario unificado:** sincronización en tiempo real con Airbnb y Booking.com mediante arquitectura de adaptadores (channel manager), previniendo el double-booking de forma automática.
+- **Gestión de inventario multipropiedad:** administración centralizada de ubicaciones, habitaciones, comodidades y capacidades desde un solo panel.
+- **Sistema de cotización y finanzas por centro de costo:** control contable separado por propiedad o departamento, con cálculo de anticipos, comisiones y rentabilidad mensual real (P&L).
+- **Módulo operativo (mantenimiento y staff):** disparo automático de tareas al equipo logístico (limpieza, check-in, mantenimiento) tras eventos del sistema.
+- **CRM inmobiliario:** base de datos centralizada de huéspedes, identificación de clientes recurrentes y automatización de comunicaciones pre-llegada por email y WhatsApp.
+- **Portal de huésped con marca propia (white-label):** vista personalizada con la identidad corporativa del administrador, ofreciendo al huésped una experiencia profesional sin intermediarios visibles.
+
+**Estado actual — Alcance del MVP (16 semanas):**
+
+La versión inicial incluye el motor de reservas, el esquema multi-tenant, la sincronización básica con Airbnb y Booking.com, el módulo financiero por centro de costo y el portal white-label de huésped. El primer cliente piloto (Emilamar Alojamientos, Cartagena y San Andrés) migrará su operación completa desde Excel durante el primer mes post-lanzamiento.
+
+**¿Qué queda fuera en esta fase MVP?**
+
+- Integración con la API oficial de WhatsApp Business (automatización de mensajes de check-in/out): prevista para el mes 6–8.
+- Facturación electrónica automática (DIAN) y cumplimiento normativo RNT: segunda iteración post-MVP.
+- Precios dinámicos con inteligencia artificial y recomendaciones de tarifa: hoja de ruta de largo plazo.
+- Módulo marketplace para comisionistas e inversionistas: objetivo de la versión 2.0.
+
+**Integraciones y requisitos técnicos críticos:**
+
+La arquitectura es **Decoupled, API-First y Monolito Modular en backend (Python/Django sobre AWS)**, con frontend en Next.js/React. La base de datos es multi-tenant con aislamiento lógico por Tenant ID, lo que garantiza la privacidad de datos entre clientes y reduce significativamente los costos de infraestructura al escalar.
+
 ---
+
+## 4.2 Propuesta de Valor
+
+**Beneficio principal y medible:**
+
+Un property manager que hoy administra 15 propiedades con Excel y WhatsApp dedica en promedio entre 3 y 5 horas diarias a tareas manuales repetitivas (responder consultas, bloquear fechas manualmente, generar reportes, asignar limpieza). Con nuestro PMS, ese tiempo se reduce en un estimado del **60–70%**, eliminando el riesgo de double-booking y entregando un estado financiero real por propiedad en tiempo real, sin necesidad de formación técnica avanzada.
+
+**Diferenciador defendible:**
+
+| Dimensión | Competidores globales (Guesty, Hostaway) | Nuestra solución |
+|---|---|---|
+| **Costo** | Tarifa fija + comisión por reserva (1–3% del ingreso bruto) | Tarifa fija mensual predecible, **sin comisiones por reserva** |
+| **Escalabilidad de precio** | Aumenta con cada propiedad y cada reserva | Bajo costo marginal gracias a arquitectura multi-tenant |
+| **Adaptación al mercado** | Diseño para EE.UU./Europa; soporte mayormente en inglés | Nativo para LATAM: WhatsApp, normativa colombiana, soporte en español |
+| **Marca del operador** | White-label disponible solo en tiers premium | White-label incluido desde el plan base |
+| **Finanzas por propiedad** | Módulo adicional o limitado | P&L por centro de costo integrado en el core del sistema |
+
+**¿Por qué es creíble?**
+
+- El equipo fundador tiene experiencia directa en el ecosistema: identificó el problema de primera mano con anfitriones reales en Cartagena y San Andrés.
+- Ya existe un cliente piloto comprometido (Emilamar Alojamientos), lo que valida la disposición a pagar y el dolor real del segmento.
+- La arquitectura técnica elegida (multi-tenant, cloud-native) es la misma que usan los líderes globales, pero aplicada a una estructura de costos optimizada para el mercado latinoamericano.
+- Colombia es el tercer mercado de short-term rentals en América Latina (USD 436 millones en 2023) con baja penetración de PMS dedicados, lo que representa una ventana de oportunidad real y cuantificable.
+
+**¿Por qué elegiría esta solución primero?**
+
+Porque es la única opción que combina el poder funcional de un PMS empresarial (channel manager, finanzas, CRM, white-label) con un precio justo y sin penalizar el volumen de reservas — exactamente el punto de dolor más mencionado por los property managers colombianos frente a las alternativas globales.
+
+---
+
+## 4.3 Ciclo de Vida del Producto
+
+### Etapas del Ciclo de Vida
+
+**Etapa 1 — Introducción / MVP (Meses 1–5)**
+
+- **Objetivo:** Validar el producto en condiciones reales de operación con el cliente piloto.
+- **Métricas clave:** Tasa de adopción del piloto (meta: 100% migración desde Excel en el primer mes), número de reservas procesadas sin errores, tiempo de onboarding, NPS del usuario.
+- **Criterio de paso:** El cliente piloto opera de forma autónoma durante 30 días consecutivos sin incidencias críticas y sin volver a usar Excel para tareas core.
+- **Política de soporte:** Soporte directo del equipo fundador, respuesta máxima en 4 horas. Actualizaciones semanales de corrección de bugs.
+
+**Etapa 2 — Crecimiento / Adquisición (Meses 6–18)**
+
+- **Objetivo:** Escalar a 15 clientes activos en el mercado colombiano, completar los módulos avanzados (WhatsApp API, facturación electrónica) y establecer procesos de onboarding replicables.
+- **Métricas clave:** MRR (Monthly Recurring Revenue), tasa de churn mensual (meta: <3%), tiempo promedio de onboarding de nuevos clientes, número de propiedades gestionadas en la plataforma.
+- **Criterio de paso:** Alcanzar $USD 10.000 MRR estable con churn inferior al 3% mensual y al menos 3 referencias activas de clientes.
+- **Política de soporte:** Portal de soporte en línea, SLA de respuesta en 8 horas hábiles. Actualizaciones de funcionalidades cada 4–6 semanas con release notes en español.
+
+**Etapa 3 — Madurez / Consolidación (Año 2–3)**
+
+- **Objetivo:** Ser el PMS de referencia para property managers medianos en Colombia. Consolidar 100+ clientes activos, integrar el módulo marketplace y comenzar expansión regional.
+- **Métricas clave:** Participación de mercado en Colombia, NPS sostenido >50, tasa de expansión de cuentas (upsell), ingresos por cliente por año.
+- **Criterio de paso:** Penetración del 5% del mercado objetivo colombiano y primer cliente internacional activo.
+- **Política de soporte:** Customer Success Manager dedicado para cuentas >20 propiedades. SLA de 4 horas para incidencias críticas. Actualizaciones de producto trimestrales con hoja de ruta pública.
+
+**Etapa 4 — Expansión / Internacionalización (Año 3–5)**
+
+- **Objetivo:** Ingresar a México, Chile y España. Evolucionar de PMS a ecosistema marketplace donde interactúan anfitriones, comisionistas e inversionistas.
+- **Métricas clave:** ARR por país, número de transacciones en el marketplace, tiempo de adaptación normativa por mercado.
+
+### Riesgos de Obsolescencia y Estrategia de Evolución
+
+- **Riesgo principal:** Que Airbnb o Booking.com restrinjan el acceso a su API para terceros, limitando la sincronización del channel manager. **Mitigación:** Diversificar integraciones (iCal, Vrbo, Expedia) y priorizar el canal de venta directa (white-label) como alternativa independiente.
+- **Riesgo secundario:** Entrada de un competidor global (Guesty, Hostaway) con estrategia de precios agresiva para LATAM. **Mitigación:** Profundizar la ventaja de adaptación local (WhatsApp nativo, normativa colombiana, soporte en español) que los jugadores globales tardan años en replicar.
+- **Riesgo tecnológico:** Deuda técnica por decisiones tempranas de arquitectura. **Mitigación:** La arquitectura API-First y modular desde el día uno permite reemplazar o actualizar componentes sin reconstruir el sistema completo.
+- **Estrategia de retiro:** En caso de discontinuación del producto, se garantizará a los clientes un período mínimo de 12 meses de aviso previo, exportación completa de sus datos en formato estándar (CSV/JSON) y acompañamiento en la migración hacia plataformas alternativas, en línea con nuestros valores de transparencia y ética.
+
+---
+
 *Documento preparado para el Plan de Negocios — Consultora PropTech (EAFIT, 2026)*
