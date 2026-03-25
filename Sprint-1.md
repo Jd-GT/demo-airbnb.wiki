@@ -410,4 +410,136 @@ Porque es la única opción que combina el poder funcional de un PMS empresarial
 
 ---
 
-*Documento preparado para el Plan de Negocios — Consultora PropTech (EAFIT, 2026)*
+# Documentación de Calidad de Software - Backend
+
+## 1. Estándares de Nombramiento
+
+### 1.1 Justificación
+
+Se utilizan los estándares oficiales de Python y Django para mantener consistencia, legibilidad y facilitar la colaboración entre desarrolladores. Seguir estándares reconocidos por la comunidad reduce la curva de aprendizaje para nuevos miembros del equipo y mejora el mantenimiento del código.
+
+### 1.2 Estándares Python (Django REST Framework)
+
+**Referencias:**
+- [PEP 8 - Style Guide for Python Code](https://peps.python.org/pep-0008/)
+- [Django Coding Style](https://docs.djangoproject.com/en/5.0/internals/contributing/writing-code/coding-style/)
+
+| Elemento | Convención | Ejemplo |
+|----------|------------|---------|
+| Clases | PascalCase | `PropertySerializer`, `ReservationViewSet` |
+| Funciones | snake_case | `get_property()`, `create_reservation()` |
+| Variables | snake_case | `base_price`, `tenant_id` |
+| Constantes | UPPER_SNAKE_CASE | `MAX_GUESTS`, `DEFAULT_STATUS` |
+| Archivos | snake_case | `serializers.py`, `views.py` |
+| Paquetes | snake_case | `apps.booking.services` |
+
+**Ejemplos de código:**
+```python
+class PropertySerializer(serializers.ModelSerializer):
+    """Serializer for Property model."""
+    
+    base_price = serializers.DecimalField(max_digits=10, decimal_places=2)
+    capacity_adults = serializers.IntegerField()
+    
+    def get_amenities(self, obj):
+        return obj.amenities.all()
+
+
+def calculate_total(base_price: int, cleaning_fee: int) -> int:
+    """Calculate total price including cleaning fee."""
+    return base_price + cleaning_fee
+```
+
+---
+
+## 2. Análisis Estático de Código
+
+### 2.1 Justificación
+
+El análisis estático de código permite detectar errores, vulnerabilidades y violaciones de estilo antes de ejecutar el código. Esto reduce bugs en producción, mejora la calidad del código y enforcea los estándares de nombrado de forma automática.
+
+### 2.2 Herramienta Utilizada: Ruff
+
+**¿Qué es Ruff?**
+Ruff es un linter y formateador ultrarrápido para Python, escrito en Rust. Es hasta 10-100x más rápido que herramientas tradicionales como flake8 o pylint.
+
+**Referencias:**
+- [Ruff - GitHub](https://github.com/astral-sh/ruff)
+- [Ruff Documentation](https://docs.astral.sh/ruff/)
+
+**Justificación de elección:**
+- Velocidad extrema (escrito en Rust)
+- Combina linter y formateador en una sola herramienta
+- Amplia comunidad y soporte activo
+- Configuración simple mediante archivos TOML
+- Detecta y corrige automáticamente errores de estilo
+
+**Configuración actual (`ruff.toml`):**
+
+```toml
+target-version = "py311"
+
+[lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort (ordenamiento de imports)
+    "B",   # flake8-bugbear (bugs comunes)
+    "C4",  # flake8-comprehensions (mejores comprehensions)
+    "UP",  # pyupgrade (sintaxis moderna de Python)
+]
+ignore = [
+    "E501",  # line too long (manejado por formateador)
+    "B008",  # no realizar llamadas a funciones en argumentos por defecto
+]
+
+[lint.per-file-ignores]
+"__init__.py" = ["F401"]
+
+[format]
+quote-style = "single"
+```
+
+**Explicación de configuración:**
+- `target-version = "py311"`: Compatible con Python 3.11
+- `select`: Reglas activas (errores, warnings, imports, bugs, comprehensions, sintaxis moderna)
+- `ignore`: Reglas ignoradas (E501 para líneas largas, B008 para defaults complejos)
+- `per-file-ignores`: Ignora F401 (import no usado) en `__init__.py`
+- `quote-style = "single"`: Usa comillas simples
+
+**Reglas activas:**
+
+| Regla | Descripción |
+|-------|-------------|
+| E, W (pycodestyle) | Errores y warnings de estilo Python |
+| F (pyflakes) | Errores básicos de Python |
+| I (isort) | Ordenamiento de imports |
+| B (flake8-bugbear) | Patrones de bugs comunes |
+| C4 (comprehensions) | Mejores prácticas de list/dict comprehensions |
+| UP (pyupgrade) | Sintaxis moderna de Python |
+
+---
+
+## 3. Comandos
+
+### Instalación
+
+```bash
+pip install -r requirements.txt
+```
+
+### Ejecución
+
+```bash
+# Ejecutar análisis
+ruff check .
+
+# Corregir errores automáticamente
+ruff check --fix .
+
+# Formatear código
+ruff format .
+```
+
+---
