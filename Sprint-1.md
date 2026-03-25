@@ -543,3 +543,95 @@ ruff format .
 ```
 
 ---
+
+# Reporte de Cobertura de Pruebas
+
+## Resumen General
+
+| Métrica | Valor |
+|---------|-------|
+| **Total de Tests** | 5 |
+| **Líneas Totales** | 1,063 |
+| **Líneas Cubiertas** | 889 |
+| **Líneas Sin Cubrir** | 174 |
+| **Cobertura Total** | **84%** |
+
+## Resultados de Tests
+
+```
+Ran 5 tests in 2.274s
+
+OK
+```
+
+## Cobertura por Módulo
+
+### Módulos con Alta Cobertura (90%+)
+
+| Módulo | Cobertura |
+|--------|-----------|
+| apps.booking.tests | 100% |
+| apps.core.tests | 100% |
+| apps.booking.models | 96% |
+| demoairbnb.settings | 96% |
+| apps.crm.models | 95% |
+| apps.booking.views | 95% |
+| apps.inventory.views | 94% |
+| apps.inventory.models | 92% |
+| apps.core.constants | 92% |
+| apps.core.models | 91% |
+
+### Módulos con Cobertura Media (70-89%)
+
+| Módulo | Cobertura |
+|--------|-----------|
+| apps.booking.serializers | 87% |
+| apps.core.permissions | 85% |
+| apps.booking.services | 84% |
+| manage.py | 82% |
+| apps.core.services | 80% |
+| apps.core.views | 77% |
+| apps.core.managers | 70% |
+| apps.core.serializers | 70% |
+| apps.core.middleware | 71% |
+
+### Módulos con Baja Cobertura (<70%)
+
+| Módulo | Cobertura |
+|--------|-----------|
+| apps.inventory.serializers | 55% |
+| apps.crm.views | 66% |
+| apps.crm.serializers | 47% |
+| apps.finance.urls | 0% |
+| demoairbnb.asgi | 0% |
+| demoairbnb.wsgi | 0% |
+
+## Análisis
+
+### Fortalezas
+- Tests unitarios cubriendo los flujos principales de **booking** y **core**
+- Modelos bien cubiertos (91-100%)
+- Views de booking e inventory con alta cobertura (94-95%)
+
+### Áreas de Mejora
+- **Serializers** de CRM e Inventory tienen baja cobertura (47-55%)
+- **Finance** app no tiene tests (urls al 0%)
+- **Middleware** y **managers** de core tienen cobertura baja (70-71%)
+
+## Cómo Ejecutar las Pruebas
+
+```bash
+# Instalar dependencias
+pip install -r requirements.txt
+
+# Ejecutar pruebas con coverage
+cd demoairbnb
+coverage run --source='.' manage.py test
+
+# Ver reporte en terminal
+coverage report
+
+# Ver reporte en HTML (más detallado)
+coverage html
+# Abrir htmlcov/index.html en el navegador
+```
