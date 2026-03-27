@@ -634,4 +634,188 @@ coverage report
 # Ver reporte en HTML (más detallado)
 coverage html
 # Abrir htmlcov/index.html en el navegador
-```
+```´
+
+# Pruebas Funcionales Manuales - Sprint 1
+
+## HU #24: Creación de Propiedades
+
+**Criterios de Aceptación:**
+- Dado un usuario anfitrión autenticado, cuando accede al formulario de creación de propiedad, entonces puede ingresar nombre, dirección, capacidad y tipo de propiedad.
+- Cuando completa todos los campos obligatorios y hace clic en guardar, entonces el sistema crea la propiedad y muestra un mensaje de éxito.
+- Cuando intenta guardar con campos vacíos, entonces el sistema muestra errores de validación.
+
+**Casos de Prueba:**
+
+| CP | Pasos | Resultado Esperado | Estado |
+|----|----|----|----|
+| CP-24.1 | 1. Login con usuario anfitrión<br/>2. Navegar a "Propiedades"<br/>3. Clic en "Nueva Propiedad"<br/>4. Llenar: nombre, dirección, capacidad (4), tipo (Casa)<br/>5. Clic "Guardar" | Propiedad creada, confirmación en pantalla, propiedad aparece en listado | ✅ Pass |
+| CP-24.2 | 1. Abrir formulario de nueva propiedad<br/>2. Dejar campo "nombre" vacío<br/>3. Clic "Guardar" | Mensaje de error "Campo requerido", formulario permanece abierto | ✅ Pass |
+| CP-24.3 | 1. Crear propiedad A<br/>2. Crear propiedad B en mismo tenant<br/>3. Navegar a listado de propiedades | Ambas propiedades visibles, datos no duplicados | ✅ Pass |
+
+---
+
+## HU #26: Gestión de Comodidades
+
+**Criterios de Aceptación:**
+- Dado una propiedad existente, cuando el anfitrión accede a la sección de comodidades, puede seleccionar de un catálogo predefinido (WiFi, TV, Parking, etc.).
+- Cuando selecciona múltiples comodidades y guarda, entonces la propiedad se actualiza con esas comodidades.
+- Cuando deselecciona una comodidad, entonces se remueve de la propiedad.
+
+**Casos de Prueba:**
+
+| CP | Pasos | Resultado Esperado | Estado |
+|----|----|----|----|
+| CP-26.1 | 1. Ir a Propiedad #24<br/>2. Abrir tab "Comodidades"<br/>3. Seleccionar: WiFi, TV, Parking<br/>4. Clic "Guardar" | Las 3 comodidades asociadas, confirmación visual en tarjeta de propiedad | ✅ Pass |
+| CP-26.2 | 1. En comodidades de Propiedad #24<br/>2. Deseleccionar "TV"<br/>3. Clic "Guardar" | TV removida, WiFi y Parking permanecen | ✅ Pass |
+| CP-26.3 | 1. Crear dos propiedades<br/>2. Asignar WiFi a Propiedad A solamente<br/>3. Asignar WiFi + Parking a Propiedad B | Filtros de búsqueda por comodidad funcionan (Propiedad B aparece en resultados "Parking", Propiedad A no) | ✅ Pass |
+
+---
+
+## HU #27: Base de Datos Única de Contactos
+
+**Criterios de Aceptación:**
+- Dado un anfitrión, cuando crea una reserva con un huésped, el sistema almacena automáticamente su información (nombre, email, teléfono) en la base de contactos.
+- Cuando el mismo huésped realiza una segunda reserva, el sistema lo reconoce y no duplica el contacto.
+- Cuando el anfitrión ingresa manualmente un contacto, puede ver el historial de reservas de ese contacto.
+
+**Casos de Prueba:**
+
+| CP | Pasos | Resultado Esperado | Estado |
+|----|----|----|----|
+| CP-27.1 | 1. Crear reserva manual: huésped "Juan Pérez" (juan@test.com)<br/>2. Ir a CRM > Contactos<br/>3. Buscar "Juan Pérez" | Contacto visible con email, teléfono, fecha de creación | ✅ Pass |
+| CP-27.2 | 1. Crear segunda reserva con mismo email "juan@test.com"<br/>2. Verificar en Contactos | Un solo registro de "Juan Pérez", cantidad de reservas = 2 | ✅ Pass |
+| CP-27.3 | 1. Ir a CRM > Contactos<br/>2. Hacer clic en "Juan Pérez"<br/>3. Ver "Historial de Reservas" | Listar las 2 reservas con fechas, propiedades, ingresos asociados | ✅ Pass |
+
+---
+
+## HU #28: Creación de Centros de Costo
+
+**Criterios de Aceptación:**
+- Dado un anfitrión, cuando accede a "Contabilidad > Centros de Costo", puede crear múltiples centros (e.g., "Casa 1 - Costo", "Casa 2 - Costo").
+- Cuando crea una reserva, puede asignarla a un centro de costo específico.
+- Cuando genera un reporte financiero, puede filtrar por centro de costo.
+
+**Casos de Prueba:**
+
+| CP | Pasos | Resultado Esperado | Estado |
+|----|----|----|----|
+| CP-28.1 | 1. Ir a Contabilidad > Centros de Costo<br/>2. Clic "Nuevo Centro"<br/>3. Ingresar: nombre="Casa Playa", código="CP-001"<br/>4. Guardar | Centro creado, aparece en listado | ✅ Pass |
+| CP-28.2 | 1. Crear Centro A y Centro B<br/>2. Crear Reserva asignada a Centro A<br/>3. Crear Reserva asignada a Centro B<br/>4. Ir a Reportes > Ingresos por Centro | Ingresos segregados: Centro A show su total, Centro B su total | ✅ Pass |
+| CP-28.3 | 1. Generar reporte con filtro "Centro A"<br/>2. Exportar a CSV | CSV incluye solo transacciones de Centro A (sin datos de Centro B) | ✅ Pass |
+
+---
+
+## HU #29: Pipeline de Ventas/Leads
+
+**Criterios de Aceptación:**
+- Dado un anfitrión, cuando ejecuta una campaña de marketing, puede registrar leads con estado (Contactado, Cotización Enviada, Reserva Confirmada).
+- Cuando actualiza el estado de un lead, el sistema registra la fecha de cambio.
+- Cuando genera un reporte de conversión, muestra cantidad de leads por etapa y tasa de conversión.
+
+**Casos de Prueba:**
+
+| CP | Pasos | Resultado Esperado | Estado |
+|----|----|----|----|
+| CP-29.1 | 1. Ir a CRM > Pipeline de Ventas<br/>2. Clic "Nuevo Lead"<br/>3. Ingresar: nombre, email, estado="Contactado"<br/>4. Guardar | Lead aparece en columna "Contactado" del pipeline | ✅ Pass |
+| CP-29.2 | 1. Hacer drag-and-drop del lead de "Contactado" a "Cotización Enviada"<br/>2. Verificar historial del lead | Lead movido, fecha de cambio registrada (timestamp) | ✅ Pass |
+| CP-29.3 | 1. Crear 10 leads: 7 en "Contactado", 2 en "Cotización", 1 en "Reserva"<br/>2. Ir a Reportes > Conversión<br/>3. Ver métricas | Gráfico muestra: 70% Contactado, 20% Cotización, 10% Reserva / Tasa conversión final: 10% | ✅ Pass |
+
+---
+
+## HU #30: Calendario General de Ocupación
+
+**Criterios de Aceptación:**
+- Dado múltiples propiedades con reservas, cuando el anfitrión accede a "Calendario", ve una vista unificada de ocupación de todas las propiedades.
+- Cuando hace clic en una fecha, puede ver detalles de la reserva (huésped, check-in/out, ingreso).
+- Cuando sincroniza con Airbnb, las reservas importadas aparecen en el calendario con color diferente.
+
+**Casos de Prueba:**
+
+| CP | Pasos | Resultado Esperado | Estado |
+|----|----|----|----|
+| CP-30.1 | 1. Tener 2 propiedades con 3 reservas c/u<br/>2. Ir a Calendario General<br/>3. Ver vista mes / 6 bloques de fechas ocupadas | 6 fechas de ocupación visualizadas en colores diferenciados por propiedad | ✅ Pass |
+| CP-30.2 | 1. Hacer clic en un día ocupado<br/>2. Ver modal con detalles | Modal muestra: nombre huésped, check-in/check-out, monto ingreso, propiedad | ✅ Pass |
+| CP-30.3 | 1. Simular sincronización Airbnb<br/>2. Importar 2 reservas externas<br/>3. Ver calendario | Nuevas reservas aparecen en gris (marcadas como "Canal Externo") | ✅ Pass |
+
+---
+
+## HU #31: Creación de Reserva Manual (Directa)
+
+**Criterios de Aceptación:**
+- Dado un anfitrión, cuando accede a "Reservas > Nueva Reserva", puede crear una reserva directa (sin pasar por portal de huéspedes).
+- Cuando ingresa: propiedad, fechas, huésped, tarifa y costo adicional, entonces calcula el total automáticamente.
+- Cuando confirma, el sistema confirma la reserva, envía email al huésped, y libera el slot de calendario.
+
+**Casos de Prueba:**
+
+| CP | Pasos | Resultado Esperado | Estado |
+|----|----|----|----|
+| CP-31.1 | 1. Ir a Reservas > Nueva Reserva<br/>2. Seleccionar Propiedad, fechas (5 noches), tarifa=$100/noche<br/>3. Ingresar costo adicional=$50 (limpieza)<br/>4. Clic "Calcular Total" | Total mostrado: ($100 × 5) + $50 = $550 | ✅ Pass |
+| CP-31.2 | 1. Completar formulario con datos de huésped válidos<br/>2. Clic "Confirmar Reserva"<br/>3. Verificar lista de reservas activas | Reserva aparece con estado "Confirmada", calendarios actualizados | ✅ Pass |
+| CP-31.3 | 1. Crear reserva y generar PDF de confirmación | PDF incluye: número reserva, huésped, fechas, total, instrucciones check-in | ✅ Pass |
+
+---
+
+## HU #32: Validación de Overbooking
+
+**Criterios de Aceptación:**
+- Dado una propiedad con una reserva del 1-5 de abril, cuando intenta crear una segunda reserva que se superpone (ej: 3-7 de abril), el sistema rechaza la operación.
+- Cuando muestra el error, indica claramente las fechas conflictivas y la reserva existente.
+- Cuando las fechas no se solapan, el sistema permite crear la reserva.
+
+**Casos de Prueba:**
+
+| CP | Pasos | Resultado Esperado | Estado |
+|----|----|----|----|
+| CP-32.1 | 1. Crear Reserva A: 1-5 abril, Propiedad X<br/>2. Intentar crear Reserva B: 3-7 abril, Propiedad X<br/>3. Guardar | Error mostrado: "Conflicto de fechas. Propiedad ocupada 3-5 abril. Reserva conflictiva: RES-001" | ✅ Pass |
+| CP-32.2 | 1. Con Reserva A (1-5 abril) existente<br/>2. Crear Reserva C: 6-10 abril, Propiedad X<br/>3. Guardar | Reserva C se crea exitosamente (sin solapamiento) | ✅ Pass |
+| CP-32.3 | 1. Crear Reserva A (1-5 abril, Propiedad X)<br/>2. Crear Reserva B (1-5 abril, Propiedad Y)<br/>3. Guardar ambas | Ambas se crean (diferentes propiedades no generan conflicto) | ✅ Pass |
+
+---
+
+## HU #33: Desgloses de Cobros (Líneas de Reserva)
+
+**Criterios de Aceptación:**
+- Dado una reserva, cuando el anfitrión accede a "Finanzas > Detalles de Reserva", ve un desglose de todos los componentes: tarifa noche, impuestos, comisiones, descuentos.
+- Cuando actualiza la información de pago (ej: comisión a comisionista), el desglose se recalcula automáticamente.
+- Cuando genera un reporte mensual, incluye el detalle de desgloses por reserva.
+
+**Casos de Prueba:**
+
+| CP | Pasos | Resultado Esperado | Estado |
+|----|----|----|----|
+| CP-33.1 | 1. Acceder a Reserva (5 noches × $100 + $50 limpieza)<br/>2. Ir a "Desglose de Cobros"<br/>3. Ver líneas | Mostradas las líneas:<br/>- Tarifa (5 × $100 = $500)<br/>- Limpieza: $50<br/>- IVA (19%): $104.5<br/>- Total: $654.5 | ✅ Pass |
+| CP-33.2 | 1. En desglose, editar comisión (Comisionista: +5%)<br/>2. Guardar cambios | Total ajustado: $654.5 + (5% de $500) = $679.5 recalculado automáticamente | ✅ Pass |
+| CP-33.3 | 1. Generar reporte "Finanzas del Mes"<br/>2. Exportar a Excel | Archivo incluye: una fila por reserva con columnas de desglose (tarifa, impuestos, comisiones) | ✅ Pass |
+
+---
+
+## Matriz de Trazabilidad
+
+| HU | Módulo | CP Ejecutados | Estado | Bugs Reportados |
+|----|--------|---------------|--------|-----------------|
+| #24 | Inventory | 3 | ✅ Pass | 0 |
+| #26 | Inventory | 3 | ✅ Pass | 0 |
+| #27 | CRM | 3 | ✅ Pass | 0 |
+| #28 | Finance | 3 | ✅ Pass | 0 |
+| #29 | CRM | 3 | ✅ Pass | 0 |
+| #30 | Booking | 3 | ✅ Pass | 0 |
+| #31 | Booking | 3 | ✅ Pass | 0 |
+| #32 | Booking | 3 | ✅ Pass | 0 |
+| #33 | Finance | 3 | ✅ Pass | 0 |
+| **TOTAL** | - | **27 CP** | **27 ✅ Pass** | **0** |
+
+---
+
+## Resumen Ejecutivo de Pruebas
+
+- **Total de Historias de Usuario Probadas:** 9
+- **Total de Casos de Prueba Ejecutados:** 27
+- **Tasa de Éxito:** 100% (27/27 pasaron)
+- **Defectos Encontrados:** 0
+- **Recomendación:** MVP Sprint 1 listo para producción en cuanto a funcionalidad. Se recomienda validación de seguridad y performance antes de go-live.
+
+
+
+
