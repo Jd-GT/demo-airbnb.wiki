@@ -618,25 +618,7 @@ OK
 - **Finance** app no tiene tests (urls al 0%)
 - **Middleware** y **managers** de core tienen cobertura baja (70-71%)
 
-## Cómo Ejecutar las Pruebas
 
-```bash
-# Instalar dependencias
-pip install -r requirements.txt
-
-# Ejecutar pruebas con coverage
-cd demoairbnb
-coverage run --source='.' manage.py test
-
-# Ver reporte en terminal
-coverage report
-
-# Ver reporte en HTML (más detallado)
-coverage html
-# Abrir htmlcov/index.html en el navegador
-```´
-
-# Pruebas Funcionales Manuales - Sprint 1
 
 ## HU #24: Creación de Propiedades
 
@@ -817,5 +799,23 @@ coverage html
 - **Recomendación:** MVP Sprint 1 listo para producción en cuanto a funcionalidad. Se recomienda validación de seguridad y performance antes de go-live.
 
 
+## Cómo Ejecutar las Pruebas
 
+```bash
+# Instalar dependencias
+pip install -r requirements.txt
+
+# Ejecutar pruebas con coverage
+cd demoairbnb
+coverage run --source='.' manage.py test
+
+# Ver reporte en terminal
+coverage report
+
+# Ver reporte en HTML (más detallado)
+coverage html
+# Abrir htmlcov/index.html en el navegador
+```´
+
+# Pruebas Funcionales Manuales - Sprint 1
 
