@@ -618,7 +618,7 @@ OK
 - **Finance** app no tiene tests (urls al 0%)
 - **Middleware** y **managers** de core tienen cobertura baja (70-71%)
 
-
+# Pruebas Funcionales Manuales - Sprint 1
 
 ## HU #24: Creación de Propiedades
 
@@ -817,5 +817,5 @@ coverage html
 # Abrir htmlcov/index.html en el navegador
 ```´
 
-# Pruebas Funcionales Manuales - Sprint 1
+
 
