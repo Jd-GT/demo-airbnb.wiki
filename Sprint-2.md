@@ -1,5 +1,154 @@
 # Resumen Ejecutivo
 
+---
+
+# 1. Caso de Negocio V2
+
+## 1. Problema y Oportunidad
+
+### 1.1 Contexto Actual
+
+La empresa **Emilamar** (gestora de propiedades de alquiler vacacional en el Caribe colombiano) enfrenta actualmente los siguientes dolores operacionales:
+
+| Problema | Impacto | Solución Actual |
+|----------|---------|-----------------|
+| **Gestión manual en Excel** | Inconsistencias, errores de cálculo, pérdida de información | Hojas de cálculo desorganizadas |
+| **Falta de control de caja** | No sabe cuánto ha recaudado ni quién le debe dinero | Registros manuales en libreta |
+| **Sin visibilidad financiera** | No conoce cuál propiedad es rentable | Reportes trimestrales estimados |
+| **Integración manual con OTAs** | Riesgo de doble-booking, ocupación incorrecta | Revisión manual de Airbnb/Booking |
+| **Comunicación reactiva** | Pierde oportunidades de venta, servicio deficiente | WhatsApp directo a clientes |
+| **Falta de reportes claros** | Imposible analizar tendencias ni tomar decisiones basadas en datos | Cálculos manuales mensuales |
+
+### 1.2 Oportunidad de Negocio
+
+Existe un **nicho de mercado sin cubrir** en Latinoamérica:
+- Herramientas PMS actuales (Lodgify, BookingSync) son caras ($50-150 USD/mes) y genéricas
+- Pequeños/medianos managers no pueden pagar esas tarifas
+- **Solución: Plataforma SaaS especializada, económica y multi-tenant** que sirva a múltiples Emilamares con la misma infraestructura, reduciendo costos significativamente
+
+---
+
+## 2. Solución y Producto
+
+### 2.1 Descripción del Producto
+
+**"Emilamar SaaS PMS"** es una **Plataforma de Gestión de Propiedades (Property Management System)** basada en cloud, diseñada para:
+- ✅ Centralizar el inventario de propiedades, reservas y clientes
+- ✅ Automatizar cálculos de precios dinámicos y descuentos
+- ✅ Generar reportes financieros en tiempo real (P&L por propiedad)
+- ✅ Automatizar confirmaciones por Email y WhatsApp
+- ✅ Sincronizar disponibilidad con Airbnb y Booking.com
+- ✅ Gestionar cobros, anticipos y saldos de forma centralizada
+
+### 2.2 Arquitectura Técnica
+
+| Componente | Tecnología | Función |
+|-----------|-----------|---------|
+| **Frontend** | Next.js (React) + TailwindCSS | Dashboard intuitivo, calendario visual |
+| **Backend** | Django REST Framework (Python) | API REST, motor de precios, lógica de negocio |
+| **BD** | PostgreSQL (AWS RDS) | Almacenamiento transaccional seguro |
+| **Hosting** | Vercel + Render.com | Escalable, costo bajo, SLA 99.5% |
+| **Integraciones** | Twilio (WhatsApp), SendGrid (Email), iCal APIs | Comunicación automatizada |
+
+### 2.3 Modelo de Arquitectura (SaaS Multi-Tenant)
+
+La solución utiliza una **arquitectura multi-tenant** con aislamiento de datos:
+- **Un** servidor backend y **una** base de datos PostgreSQL
+- Todos los clientes (Tenants) usan la misma infraestructura
+- **Aislamiento garantizado:** cada Tenant solo ve sus datos (filtro por `tenant_id` obligatorio en todos los queries)
+- **Ventaja:** costos operacionales divididos entre 10-100+ clientes, permitiendo precios competitivos
+
+### 2.4 Funcionalidades Clave (MVP V2)
+
+| Módulo | Funcionalidades |
+|--------|-----------------|
+| **Inventario** | Crear propiedades, amenities, gestionar disponibilidad |
+| **Booking & Pricing** | Crear reservas, precios dinámicos, descuentos, validar overbooking |
+| **CRM** | Base unificada de huéspedes, leads, seguimiento |
+| **Finance** | P&L por propiedad, categorización de gastos, reportes por canal |
+| **Operaciones** | Tareas de limpieza, notificaciones automáticas, auditoría |
+| **Comunicación** | Email automático 24h antes, confirmación por WhatsApp, plantillas |
+
+---
+
+## 3. Mercado y Clientes
+
+### 3.1 Target Market
+
+| Segmento | Descripción | Tamaño Potencial |
+|----------|-------------|------------------|
+| **Anfitriones Independientes** | Dueños de 1-5 propiedades en plataformas (Airbnb, Booking) | 50,000+ en Colombia |
+| **Pequeños Property Managers** | Empresas como Emilamar con 5-20 propiedades | 5,000+ en Colombia |
+| **Agencias Inmobiliarias** | Que ofrecen alquiler vacacional como servicio | 2,000+ en Colombia |
+| **Hoteles Boutique** | Pequeños hoteles que necesitan gestión flexible | 1,000+ en Colombia |
+
+**Mercado Inicial:** Región Caribe colombiana (Cartagena, Santa Marta, San Andrés) + eventual expansión a Bogotá, Medellín
+
+### 3.2 Cliente Pilot: Emilamar
+
+**Perfil:**
+- 📍 **Ubicación:** Caribe colombiano
+- 🏢 **Tamaño:** 8-12 propiedades
+- 👥 **Equipo:** 4 personas (administrador, 2 agentes de reserva, 1 recepcionista)
+- 💼 **Ingresos Mensuales:** ~$15,000-20,000 USD (estimado)
+- 🎯 **Necesidad Crítica:** Automatizar gestión de reservas, reportes financieros claros
+
+### 3.3 Propuesta de Valor
+
+| Para Emilamar (Cliente) | Beneficio |
+|------------------------|-----------|
+| Reducción de tiempo operativo | De 15-20 hrs/semana en Excel → 2-3 hrs/semana en plataforma |
+| Visibilidad financiera | Saber exactamente qué propiedad gana/pierde dinero en real-time |
+| Menos errores | Sistema previene overbooking, calcula precios automáticamente |
+| Escalabilidad | Puede agregar nuevas propiedades sin complejidad adicional |
+| Costo bajo | $7 USD/mes (vs. $50-150 con Lodgify) |
+
+### 3.4 Modelo de Negocio (SaaS)
+
+```
+Revenue Model: Freemium + Tiered Pricing
+
+NIVEL GRATUITO
+├─ 1 propiedad
+├─ Hasta 10 reservas/mes
+└─ Reportes básicos
+   → Objetivo: Product-Market Fit con Emilamar
+
+NIVEL STARTER ($29 USD/mes)
+├─ Hasta 5 propiedades
+├─ Unlimited reservas
+├─ Precios dinámicos
+├─ Reportes completos
+└─ Support por email
+   → Rentable para anfitriones independientes
+
+NIVEL PROFESSIONAL ($79 USD/mes)
+├─ Hasta 15 propiedades
+├─ API para integraciones custom
+├─ WhatsApp + Email automático
+├─ Análisis avanzado
+└─ Support prioritario
+   → Target: Property managers como Emilamar
+
+NIVEL ENTERPRISE (Custom)
+├─ Ilimitado
+├─ Integraciones personalizadas
+├─ Onboarding dedicado
+└─ Support 24/7
+   → Futuro: Hoteles y grandes operadores
+```
+
+### 3.5 Proyección Financiera (24 meses)
+
+| Métrica | Mes 3 | Mes 6 | Mes 12 | Mes 24 |
+|---------|-------|-------|--------|--------|
+| **Clientes Activos** | 3 | 8 | 25 | 75 |
+| **ARR (Annual Recurring Revenue)** | $432 | $1,440 | $7,200 | $27,000 |
+| **Costos Operacionales Mensuales** | $400 | $600 | $800 | $1,200 |
+| **Ganancia Mensual** | -$36 | $40 | $400 | $1,050 |
+
+---
+
 # 1. Caso de Negocio V2
 
 ## 4. Finanzas
