@@ -10,7 +10,7 @@ La solución construida responde directamente a los dolores de "Emilamar" (y ges
 
 ---
 
-# Sprint 3 - Cierre, Despliegue y Pulido
+# Sprint 3
 
 ## 1. Ceremonias y Backlog
 *   **Sprint Planning / Dailies / Review:**.
