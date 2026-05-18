@@ -1,4 +1,4 @@
-# 📖 Manual de Usuario - Emilamar PMS
+# Manual de Usuario - Emilamar PMS
 
 ¡Bienvenido a Emilamar PMS! Esta plataforma centralizada te permitirá gestionar tus propiedades, unificar tus reservas (de Airbnb, Booking, WhatsApp) y llevar el control financiero de tu negocio de rentas vacacionales en un solo lugar.
 
