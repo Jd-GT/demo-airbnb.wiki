@@ -143,8 +143,8 @@ La plataforma es **fácil de usar**. Se identificaron **mejoras menores** (notif
 ## 3. Manual de Usuario
 
 #### Guía
-- [ ] ¿El manual explica de forma clara, paso a paso, cómo utilizar las funciones principales de la aplicación, con un lenguaje accesible para el público objetivo?
-- [ ] ¿Incluye capturas de pantalla, ejemplos visuales o diagramas que facilitan la comprensión del uso de la app?
+- [X] ¿El manual explica de forma clara, paso a paso, cómo utilizar las funciones principales de la aplicación, con un lenguaje accesible para el público objetivo?
+- [X] ¿Incluye capturas de pantalla, ejemplos visuales o diagramas que facilitan la comprensión del uso de la app?
 
 ### Módulos a Documentar
 
@@ -182,23 +182,8 @@ La plataforma es **fácil de usar**. Se identificaron **mejoras menores** (notif
 - Actualizar estado de tareas
 - (Opcional) Plantillas de correos y mensajes automáticos
 
-### Formatos de Entrega
-- [x] Documento PDF con capturas
-- [x] Videos tutoriales (YouTube/Vimeo embebido)
-- [x] Help/Tooltip integrado en la aplicación
-- [x] Wiki en GitHub/Gitbook
-- [x] Combinación de los anteriores
 
-**Materiales Entregados:**
-1. **Manual PDF:** Pantallazos de Login/Registro, Calendario y Crear Propiedad
-2. **Videos Tutoriales:**
-   - Gestión de inventario
-   - Motor de reservas
-   - Control financiero
-   - RBAC de usuarios
-3. **Tooltips en App:** Hover en todos los campos de entrada principales
-4. **Wiki GitHub:** `/docs/MANUAL_USUARIO.md` con índice interactivo
-5. **Guía Rápida:** Lamina de referencia (1 página) para usuarios nuevos
+
 
 ---
 
