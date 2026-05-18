@@ -403,6 +403,7 @@ En caso de dudas o bloqueos:
 - Repositorio: https://github.com/Jd-GT/demo-airbnb
 - Documentación: https://github.com/Jd-GT/demo-airbnb/wiki
 - API Docs: https://api.demo-airbnb.com/api/docs/
+- Manual de Usuario: https://github.com/Jd-GT/demo-airbnb/wiki/Manual-de-Usuario
 
 
 
