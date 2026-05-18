@@ -17,7 +17,9 @@ Para ingresar a la plataforma, necesitas un código de invitación proporcionado
 4. Llena el formulario con los datos de tu empresa (Nombre, Subdominio) y tus datos personales.
 5. Haz clic en **Crear Empresa**. ¡Listo! Ya eres el Administrador (Owner) de tu entorno.
 
-> `[📸 Captura de pantalla: Formulario de creación de cuenta / Login]`
+<img width="558" height="716" alt="image" src="https://github.com/user-attachments/assets/8921ffe8-3c32-4bbb-a186-c0f21892e334" />
+
+<img width="377" height="862" alt="image" src="https://github.com/user-attachments/assets/06f5061e-8466-4571-9aa9-a04b5e508fee" />
 
 ### 1.2 Unirse a una Empresa Existente (Rol: Recepcionista / Asistente)
 1. Ingresa a la página de Login.
