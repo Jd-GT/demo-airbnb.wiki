@@ -6,102 +6,154 @@ A continuación, te explicamos paso a paso cómo utilizar las funciones principa
 
 ---
 
-## 1. Primeros Pasos: Acceso al Sistema
+## 1. Inicio de sesion
 
-Para ingresar a la plataforma, necesitas un código de invitación proporcionado por el administrador del sistema o el dueño de tu empresa.
+Pantalla: `Login`
 
-### 1.1 Crear una Empresa Nueva (Rol: Administrador / Dueño)
-1. Ingresa a la página web del sistema.
-2. Haz clic en **"Tengo un código de invitación"**.
-3. Ingresa el código y selecciona **"Para abrir una empresa nueva"**.
-4. Llena el formulario con los datos de tu empresa (Nombre, Subdominio) y tus datos personales.
-5. Haz clic en **Crear Empresa**. ¡Listo! Ya eres el Administrador (Owner) de tu entorno.
+Qué debes probar:
+1. Escribir correo y contraseña.
+2. Entrar con el boton `Iniciar Sesion`.
+3. Verificar que te lleve al panel principal.
 
-<img width="558" height="716" alt="image" src="https://github.com/user-attachments/assets/8921ffe8-3c32-4bbb-a186-c0f21892e334" />
+<img width="558" height="716" alt="image" src="https://github.com/user-attachments/assets/b2fea784-daf8-4853-891a-1013683333e3" />
+---
 
-<img width="377" height="862" alt="image" src="https://github.com/user-attachments/assets/06f5061e-8466-4571-9aa9-a04b5e508fee" />
+## 2. Panel principal (Dashboard)
 
-### 1.2 Unirse a una Empresa Existente (Rol: Recepcionista / Asistente)
-1. Ingresa a la página de Login.
-2. Ingresa el código de invitación que te compartió tu administrador.
-3. Selecciona **"Para entrar a una empresa"**.
-4. Llena tus datos personales y crea tu contraseña.
+Pantalla: `Inicio`
+
+Qué debes revisar:
+1. Que aparezcan tarjetas con datos generales.
+2. Que se vean los graficos.
+3. Que aparezcan proximos movimientos (entradas y salidas).
+
+<img width="1913" height="857" alt="image" src="https://github.com/user-attachments/assets/874172dc-9939-415e-a1f4-95be5b006e62" />
+---
+
+## 3. Propiedades
+
+Pantalla: `Propiedades`
+
+Qué debes probar:
+1. Ver la lista de propiedades.
+2. Crear una propiedad nueva.
+3. Verificar que la propiedad aparezca en la lista.
+
+<img width="1812" height="601" alt="image" src="https://github.com/user-attachments/assets/b989acb6-17fb-49ae-9d18-e895446b943b" />- `04-propiedades-crear.png`
+
+
 
 ---
 
-## 2. Navegación Principal (Dashboard)
+## 4. Calendario
 
-Al ingresar, verás el panel principal (Dashboard). En el lado izquierdo encontrarás el **Menú de Navegación** con los siguientes módulos:
+Pantalla: `Calendario`
 
-*   🏠 **Propiedades:** Inventario de tus alojamientos.
-*   📅 **Calendario / Reservas:** Vista unificada de ocupación.
-*   💰 **Finanzas:** Control de ingresos, gastos y rentabilidad.
-*   ⚙️ **Configuración:** Ajustes de la empresa e invitación a empleados.
+Qué debes probar:
+1. Ver reservas en el calendario.
+2. Crear una nueva reserva.
+3. Confirmar que la reserva aparezca en la fecha correcta.
 
-> `[📸 Captura de pantalla: Vista general del Dashboard mostrando el menú lateral]`
-
----
-
-## 3. Gestión de Propiedades
-
-Aquí puedes registrar todas las propiedades (apartamentos, casas, cabañas) que administras.
-
-### ¿Cómo añadir una nueva propiedad?
-1. Dirígete a la sección 🏠 **Propiedades** en el menú izquierdo.
-2. Haz clic en el botón superior derecho **"+ Nueva Propiedad"**.
-3. Llena la información básica: Nombre (ej. *Cabaña Vista al Mar*), Dirección, Capacidad máxima y Precio base.
-4. Haz clic en **Guardar**. La propiedad aparecerá ahora en tu lista y en el calendario general.
-
-> `[📸 Captura de pantalla: Formulario de creación de una propiedad]`
+<img width="1798" height="852" alt="image" src="https://github.com/user-attachments/assets/4244abbf-a415-4978-a7c3-83bfb59a5a77" />
 
 ---
 
-## 4. Calendario y Reservas (El corazón del sistema)
+## 5. Reservas
 
-El calendario unificado te permite ver la disponibilidad de todas tus propiedades para evitar cruces de fechas (*overbooking*).
+Pantalla: `Reservas`
 
-### ¿Cómo ver la disponibilidad?
-1. Ve a 📅 **Calendario** en el menú izquierdo.
-2. Verás una tabla donde las filas son tus propiedades y las columnas son los días del mes.
-3. Los bloques de colores representan reservas activas. 
+Qué debes probar:
+1. Ver el listado de reservas.
+2. Buscar una reserva por nombre.
+3. Filtrar por estado.
 
-> `[📸 Captura de pantalla: Vista del calendario unificado con reservas en colores]`
+<img width="1808" height="568" alt="image" src="https://github.com/user-attachments/assets/0525bf07-8cef-44fb-be72-b43a801b80c2" />
+---
 
-### ¿Cómo crear una reserva manual (ej. por WhatsApp)?
-1. En la vista de **Calendario**, haz clic en el botón **"+ Nueva Reserva"**.
-2. Selecciona la **Propiedad** deseada.
-3. Ingresa las fechas de **Check-in** y **Check-out**.
-4. Llena los datos básicos del huésped (Nombre y Teléfono).
-5. Confirma el precio total y haz clic en **Guardar Reserva**. El calendario se bloqueará automáticamente para esas fechas.
+## 6. Finanzas
 
-> `[📸 Captura de pantalla: Modal o formulario de creación de reserva]`
+Pantalla: `Finanzas`
+
+Qué debes revisar:
+1. Ver resumen de ingresos.
+2. Ver graficos de comportamiento.
+3. Confirmar que los datos se muestren sin errores.
+
+<img width="1677" height="858" alt="image" src="https://github.com/user-attachments/assets/18f2d413-5684-497d-8595-9e0f11e75b3a" />
+---
+
+## 7. Pagos
+
+Pantalla: `Pagos`
+
+Qué debes probar:
+1. Registrar un pago.
+2. Verificar que el pago quede guardado.
+3. Revisar que cambie el estado de pago de la reserva.
+
+<img width="1816" height="862" alt="image" src="https://github.com/user-attachments/assets/34985f9a-c9e1-4d83-84f2-9b28dae7048b" />
 
 ---
 
-## 5. Control de Finanzas
+## 8. Contabilidad
 
-El módulo financiero te ayuda a saber exactamente cuánto dinero está produciendo cada propiedad.
+Pantalla: `Contabilidad`
 
-### ¿Cómo registrar un gasto (ej. Aseo o Mantenimiento)?
-1. Ve a la sección 💰 **Finanzas** (o Contabilidad).
-2. Haz clic en **"Registrar Gasto"**.
-3. Selecciona la **Propiedad** a la que aplica el gasto.
-4. Ingresa el Monto, la Categoría (ej. Mantenimiento, Limpieza, Insumos) y una breve descripción.
-5. Haz clic en **Guardar**. Este gasto se restará automáticamente de las ganancias de esa propiedad en tus reportes.
+Qué debes probar:
+1. Registrar un gasto.
+2. Revisar el resumen de ingresos y gastos.
+3. Probar descarga de reporte (si aplica).
 
-> `[📸 Captura de pantalla: Vista del módulo financiero (P&L o listado de gastos)]`
+<img width="1806" height="832" alt="image" src="https://github.com/user-attachments/assets/5d1466c8-cf15-450e-a58f-c70ef84bc8bd" />
+
 
 ---
 
-## 6. Configuración y Equipo
+## 9. Tareas
 
-Si eres el Administrador, puedes invitar a tus empleados (recepcionistas, personal de aseo) a usar la plataforma.
+Pantalla: `Tareas`
 
-### ¿Cómo invitar a un miembro del equipo?
-1. Ve a ⚙️ **Configuración** (Settings) en el menú izquierdo.
-2. Busca la sección **"Equipo"** o **"Invitaciones"**.
-3. Haz clic en **"Generar código de invitación"**.
-4. Selecciona el **Rol** que tendrá esa persona (ej. Asistente).
-5. Copia el código generado y envíaselo por WhatsApp o correo a tu empleado para que se registre (siguiendo el paso 1.2 de este manual).
+Qué debes probar:
+1. Ver tareas pendientes.
+2. Crear una tarea nueva.
+3. Marcar una tarea como completada.
 
-> `[📸 Captura de pantalla: Panel de configuración mostrando un código de invitación generado]`
+<img width="1812" height="711" alt="image" src="https://github.com/user-attachments/assets/d5c86679-8aa9-45aa-be84-937b8805c799" />
+
+---
+
+## 10. Plantillas
+
+Pantalla: `Plantillas`
+
+Qué debes probar:
+1. Crear o editar un mensaje.
+2. Probar la vista previa del mensaje.
+3. Descargar el comprobante en PDF (si aplica).
+
+<img width="1657" height="587" alt="image" src="https://github.com/user-attachments/assets/2d9cccc2-2cf4-4203-a3be-b10ddc4400c6" />
+
+---
+
+## 11. Integraciones
+
+Pantalla: `Integraciones`
+
+Qué debes revisar:
+1. Ver estado de las conexiones.
+2. Confirmar que la informacion se muestre correctamente.
+
+<img width="1673" height="565" alt="image" src="https://github.com/user-attachments/assets/07c57769-fb29-466d-97e3-271723de0a21" />
+
+---
+
+## 12. Configuracion
+
+Pantalla: `Configuracion`
+
+Qué debes probar:
+1. Ver datos de la empresa.
+2. Generar codigo de invitacion.
+3. Cerrar sesion.
+
+<img width="1686" height="835" alt="image" src="https://github.com/user-attachments/assets/cccfcf40-fa35-4b6d-9cbb-22af20119ad6" />
