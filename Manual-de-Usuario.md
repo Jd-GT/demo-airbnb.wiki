@@ -15,7 +15,8 @@ Qué debes probar:
 2. Entrar con el boton `Iniciar Sesion`.
 3. Verificar que te lleve al panel principal.
 
-<img width="558" height="716" alt="image" src="https://github.com/user-attachments/assets/b2fea784-daf8-4853-891a-1013683333e3" />
+<img width="1200" alt="Login" src="https://github.com/user-attachments/assets/b2fea784-daf8-4853-891a-1013683333e3" />
+
 ---
 
 ## 2. Panel principal (Dashboard)
@@ -27,7 +28,8 @@ Qué debes revisar:
 2. Que se vean los graficos.
 3. Que aparezcan proximos movimientos (entradas y salidas).
 
-<img width="1913" height="857" alt="image" src="https://github.com/user-attachments/assets/874172dc-9939-415e-a1f4-95be5b006e62" />
+<img width="1200" alt="Dashboard" src="https://github.com/user-attachments/assets/874172dc-9939-415e-a1f4-95be5b006e62" />
+
 ---
 
 ## 3. Propiedades
@@ -39,9 +41,7 @@ Qué debes probar:
 2. Crear una propiedad nueva.
 3. Verificar que la propiedad aparezca en la lista.
 
-<img width="1812" height="601" alt="image" src="https://github.com/user-attachments/assets/b989acb6-17fb-49ae-9d18-e895446b943b" />- `04-propiedades-crear.png`
-
-
+<img width="1200" alt="Propiedades" src="https://github.com/user-attachments/assets/b989acb6-17fb-49ae-9d18-e895446b943b" />
 
 ---
 
@@ -54,7 +54,7 @@ Qué debes probar:
 2. Crear una nueva reserva.
 3. Confirmar que la reserva aparezca en la fecha correcta.
 
-<img width="1798" height="852" alt="image" src="https://github.com/user-attachments/assets/4244abbf-a415-4978-a7c3-83bfb59a5a77" />
+<img width="1200" alt="Calendario" src="https://github.com/user-attachments/assets/4244abbf-a415-4978-a7c3-83bfb59a5a77" />
 
 ---
 
@@ -67,7 +67,8 @@ Qué debes probar:
 2. Buscar una reserva por nombre.
 3. Filtrar por estado.
 
-<img width="1808" height="568" alt="image" src="https://github.com/user-attachments/assets/0525bf07-8cef-44fb-be72-b43a801b80c2" />
+<img width="1200" alt="Reservas" src="https://github.com/user-attachments/assets/0525bf07-8cef-44fb-be72-b43a801b80c2" />
+
 ---
 
 ## 6. Finanzas
@@ -79,7 +80,8 @@ Qué debes revisar:
 2. Ver graficos de comportamiento.
 3. Confirmar que los datos se muestren sin errores.
 
-<img width="1677" height="858" alt="image" src="https://github.com/user-attachments/assets/18f2d413-5684-497d-8595-9e0f11e75b3a" />
+<img width="1200" alt="Finanzas" src="https://github.com/user-attachments/assets/18f2d413-5684-497d-8595-9e0f11e75b3a" />
+
 ---
 
 ## 7. Pagos
@@ -91,7 +93,7 @@ Qué debes probar:
 2. Verificar que el pago quede guardado.
 3. Revisar que cambie el estado de pago de la reserva.
 
-<img width="1816" height="862" alt="image" src="https://github.com/user-attachments/assets/34985f9a-c9e1-4d83-84f2-9b28dae7048b" />
+<img width="1200" alt="Pagos" src="https://github.com/user-attachments/assets/34985f9a-c9e1-4d83-84f2-9b28dae7048b" />
 
 ---
 
@@ -104,8 +106,7 @@ Qué debes probar:
 2. Revisar el resumen de ingresos y gastos.
 3. Probar descarga de reporte (si aplica).
 
-<img width="1806" height="832" alt="image" src="https://github.com/user-attachments/assets/5d1466c8-cf15-450e-a58f-c70ef84bc8bd" />
-
+<img width="1200" alt="Contabilidad" src="https://github.com/user-attachments/assets/5d1466c8-cf15-450e-a58f-c70ef84bc8bd" />
 
 ---
 
@@ -118,7 +119,7 @@ Qué debes probar:
 2. Crear una tarea nueva.
 3. Marcar una tarea como completada.
 
-<img width="1812" height="711" alt="image" src="https://github.com/user-attachments/assets/d5c86679-8aa9-45aa-be84-937b8805c799" />
+<img width="1200" alt="Tareas" src="https://github.com/user-attachments/assets/d5c86679-8aa9-45aa-be84-937b8805c799" />
 
 ---
 
@@ -131,7 +132,7 @@ Qué debes probar:
 2. Probar la vista previa del mensaje.
 3. Descargar el comprobante en PDF (si aplica).
 
-<img width="1657" height="587" alt="image" src="https://github.com/user-attachments/assets/2d9cccc2-2cf4-4203-a3be-b10ddc4400c6" />
+<img width="1200" alt="Plantillas" src="https://github.com/user-attachments/assets/2d9cccc2-2cf4-4203-a3be-b10ddc4400c6" />
 
 ---
 
@@ -143,7 +144,7 @@ Qué debes revisar:
 1. Ver estado de las conexiones.
 2. Confirmar que la informacion se muestre correctamente.
 
-<img width="1673" height="565" alt="image" src="https://github.com/user-attachments/assets/07c57769-fb29-466d-97e3-271723de0a21" />
+<img width="1200" alt="Integraciones" src="https://github.com/user-attachments/assets/07c57769-fb29-466d-97e3-271723de0a21" />
 
 ---
 
@@ -156,4 +157,4 @@ Qué debes probar:
 2. Generar codigo de invitacion.
 3. Cerrar sesion.
 
-<img width="1686" height="835" alt="image" src="https://github.com/user-attachments/assets/cccfcf40-fa35-4b6d-9cbb-22af20119ad6" />
+<img width="1200" alt="Configuracion" src="https://github.com/user-attachments/assets/cccfcf40-fa35-4b6d-9cbb-22af20119ad6" />
