@@ -205,7 +205,7 @@ Desde la perspectiva de la **empresa de software**, el proyecto es **EXCEPCIONAL
 
 ### Pruebas de Usabilidad
 
- Pruebas de Usabilidad
+ 
 
 ## Prueba de Usabilidad n.° 1: Portal del Huésped y Descarga de Voucher PDF
 
