@@ -498,6 +498,11 @@ La tarea 1 tuvo una tasa de éxito del 80%, lo que indica que identificar el apa
 - ✅ Tests: Ejecución automática antes de permitir merge a main
 - ✅ Rollback: Botón de reversión a versión anterior en ambas plataformas
 
+
+Sitio de la app:
+
+http://198.211.105.159
+
 #### Documentación de Despliegue
 
 **Archivos de Documentación:**
@@ -635,4 +640,6 @@ frontend/demo-airbnb/
 En caso de dudas o bloqueos:
 - Repositorio: https://github.com/Jd-GT/demo-airbnb
 - Documentación: https://github.com/Jd-GT/demo-airbnb/wiki
+
+
 
