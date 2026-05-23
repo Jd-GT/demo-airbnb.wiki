@@ -205,61 +205,259 @@ Desde la perspectiva de la **empresa de software**, el proyecto es **EXCEPCIONAL
 
 ### Pruebas de Usabilidad
 
-<html>
-<body>
-<!--StartFragment--><h3 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Prueba de Usabilidad n.° 1: Portal del Huésped y Descarga de Voucher PDF</h3>
-<h4 class="text-text-100 mt-2 -mb-1 text-base font-bold">Contexto</h4>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Con el objetivo de evaluar la experiencia del cliente final, el equipo realizó una prueba centrada en el <strong>Portal Público del Huésped</strong> y la funcionalidad de descarga del voucher PDF (US-4.5), siguiendo el Protocolo de Pruebas de Usabilidad definido en el Sprint 2. Era crítico validar que un huésped, sin ningún entrenamiento previo, pudiera acceder a su información y obtener su comprobante desde un dispositivo móvil (NFR-5.6).</p>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h4 class="text-text-100 mt-2 -mb-1 text-base font-bold">Ejecución — Protocolo</h4>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Participantes reclutados:</strong></p>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Se convocó a 5 personas externas al proyecto, todas con al menos una reserva de alojamiento realizada en el último año en cualquier plataforma, representando al público objetivo definido en el Sprint 2 (huéspedes finales sin formación técnica):</p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Samuel Herrera</strong> — evaluó la claridad general del portal y la jerarquía de información.</li>
-<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Jacobo Pava</strong> — se centró en el flujo de navegación desde el link de confirmación hasta la descarga.</li>
-<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Emmanuel Alvarez</strong> — probó la experiencia completa desde un dispositivo Android de gama media.</li>
-<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Sofía Herrera</strong> — evaluó la legibilidad del voucher PDF y su utilidad como soporte formal.</li>
-<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Ana Isabel</strong> — probó el portal desde un iPhone, representando al usuario menos técnico.</li>
-</ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Tareas aplicadas (según protocolo Sprint 2):</strong></p>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Todas las tareas fueron aplicadas tal como estaban planteadas en el protocolo, sin modificaciones:</p>
-<ol class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-decimal flex flex-col gap-1 pl-8 mb-3">
-<li class="font-claude-response-body whitespace-normal break-words pl-2"><em>"Te acaban de enviar un link de confirmación de tu reserva en un apartamento en Cartagena. Ábrelo y dime qué información encuentras sobre tu estadía."</em></li>
-<li class="font-claude-response-body whitespace-normal break-words pl-2"><em>"Necesitas el comprobante de tu reserva para enviárselo a tu jefe como soporte de viaje. Descárgalo desde aquí."</em></li>
-<li class="font-claude-response-body whitespace-normal break-words pl-2"><em>"Tienes dudas sobre el WiFi del apartamento. ¿Encuentras esa información aquí?"</em></li>
-</ol>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Preguntas de seguimiento (post-prueba, según protocolo Sprint 2):</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="font-claude-response-body whitespace-normal break-words pl-2">¿Qué tan fácil fue encontrar la información de tu reserva? (Escala 1–5)</li>
-<li class="font-claude-response-body whitespace-normal break-words pl-2">¿Hubo algún momento en que no supiste qué hacer o dónde hacer clic?</li>
-<li class="font-claude-response-body whitespace-normal break-words pl-2">¿Confiarías en este portal como comprobante oficial de tu reserva? ¿Por qué?</li>
-<li class="font-claude-response-body whitespace-normal break-words pl-2">¿Qué cambiarías o añadirías a esta pantalla?</li>
-</ul>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h4 class="text-text-100 mt-2 -mb-1 text-base font-bold">Resultados</h4>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Datos recopilados por tarea:</strong></p>
-<div class="overflow-x-auto w-full px-2 mb-6">
-Tarea | Participante | Éxito | Tiempo | Errores / Observaciones
--- | -- | -- | -- | --
-Tarea 1 | Samuel Herrera | ✓ | 1:10 min | Ninguno
-Tarea 1 | Jacobo Pava | ✓ | 1:45 min | Buscó en menú superior antes de leer el contenido
-Tarea 1 | Emmanuel Alvarez | ✓ | 1:20 min | Ninguno
-Tarea 1 | Sofía Herrera | ✓ | 0:58 min | Ninguno
-Tarea 1 | Ana Isabel | ✓ | 2:10 min | Confundió el link de confirmación con spam
-Tarea 2 | Samuel Herrera | ✗ | 3:30 min | No encontró el botón de descarga en móvil
-Tarea 2 | Jacobo Pava | ✗ | 4:05 min | Buscó el botón en la parte superior; estaba al fondo
-Tarea 2 | Emmanuel Alvarez | ✗ | 3:50 min | Intentó usar la función "compartir" del navegador
-Tarea 2 | Sofía Herrera | ✗ | 2:55 min | Encontró el botón solo tras hacer scroll completo
-Tarea 2 | Ana Isabel | ✗ | 5:10 min | No completó la tarea
-Tarea 3 | Samuel Herrera | ✓ | 0:45 min | Ninguno
-Tarea 3 | Jacobo Pava | ✓ | 1:00 min | Ninguno
-Tarea 3 | Emmanuel Alvarez | ✓ | 0:50 min | Ninguno
-Tarea 3 | Sofía Herrera | ✓ | 0:40 min | Ninguno
-Tarea 3 | Ana Isabel | ✓ | 1:30 min | Tardó en identificar la sección de comodidades
+ Pruebas de Usabilidad
 
-</div><!--EndFragment-->
-</body>
-</html>
+## Prueba de Usabilidad n.° 1: Portal del Huésped y Descarga de Voucher PDF
+
+### Contexto
+
+Con el objetivo de evaluar la experiencia del cliente final, el equipo realizó una prueba centrada en el **Portal Público del Huésped** y la funcionalidad de descarga del voucher PDF (US-4.5), siguiendo el Protocolo de Pruebas de Usabilidad definido en el Sprint 2. Era crítico validar que un huésped, sin ningún entrenamiento previo, pudiera acceder a su información y obtener su comprobante desde un dispositivo móvil (NFR-5.6).
+
+---
+
+### Ejecución — Protocolo
+
+**Participantes reclutados:**
+
+Se convocó a 5 personas externas al proyecto, todas con al menos una reserva de alojamiento realizada en el último año en cualquier plataforma, representando al público objetivo definido en el Sprint 2 (huéspedes finales sin formación técnica):
+
+- **Samuel Herrera** — evaluó la claridad general del portal y la jerarquía de información.
+- **Jacobo Pava** — se centró en el flujo de navegación desde el link de confirmación hasta la descarga.
+- **Emmanuel Alvarez** — probó la experiencia completa desde un dispositivo Android de gama media.
+- **Sofía Herrera** — evaluó la legibilidad del voucher PDF y su utilidad como soporte formal.
+- **Ana Isabel** — probó el portal desde un iPhone, representando al usuario menos técnico.
+
+**Tareas aplicadas (según protocolo Sprint 2):**
+
+Todas las tareas fueron aplicadas tal como estaban planteadas en el protocolo, sin modificaciones:
+
+1. *"Te acaban de enviar un link de confirmación de tu reserva en un apartamento en Cartagena. Ábrelo y dime qué información encuentras sobre tu estadía."*
+2. *"Necesitas el comprobante de tu reserva para enviárselo a tu jefe como soporte de viaje. Descárgalo desde aquí."*
+3. *"Tienes dudas sobre el WiFi del apartamento. ¿Encuentras esa información aquí?"*
+
+**Preguntas de seguimiento (post-prueba, según protocolo Sprint 2):**
+
+- ¿Qué tan fácil fue encontrar la información de tu reserva? (Escala 1–5)
+- ¿Hubo algún momento en que no supiste qué hacer o dónde hacer clic?
+- ¿Confiarías en este portal como comprobante oficial de tu reserva? ¿Por qué?
+- ¿Qué cambiarías o añadirías a esta pantalla?
+
+---
+
+### Resultados
+
+**Datos recopilados por tarea:**
+
+| Tarea | Participante | Éxito | Tiempo | Errores / Observaciones |
+| --- | --- | --- | --- | --- |
+| Tarea 1 | Samuel Herrera | Sí | 1:10 min | Ninguno |
+| Tarea 1 | Jacobo Pava | Sí | 1:45 min | Buscó en menú superior antes de leer el contenido |
+| Tarea 1 | Emmanuel Alvarez | Sí | 1:20 min | Ninguno |
+| Tarea 1 | Sofía Herrera | Sí | 0:58 min | Ninguno |
+| Tarea 1 | Ana Isabel | Sí | 2:10 min | Confundió el link de confirmación con spam |
+| Tarea 2 | Samuel Herrera | No | 3:30 min | No encontró el botón de descarga en móvil |
+| Tarea 2 | Jacobo Pava | No | 4:05 min | Buscó el botón en la parte superior; estaba al fondo |
+| Tarea 2 | Emmanuel Alvarez | No | 3:50 min | Intentó usar la función "compartir" del navegador |
+| Tarea 2 | Sofía Herrera | No | 2:55 min | Encontró el botón solo tras hacer scroll completo |
+| Tarea 2 | Ana Isabel | No | 5:10 min | No completó la tarea |
+| Tarea 3 | Samuel Herrera | Sí | 0:45 min | Ninguno |
+| Tarea 3 | Jacobo Pava | Sí | 1:00 min | Ninguno |
+| Tarea 3 | Emmanuel Alvarez | Sí | 0:50 min | Ninguno |
+| Tarea 3 | Sofía Herrera | Sí | 0:40 min | Ninguno |
+| Tarea 3 | Ana Isabel | Sí | 1:30 min | Tardó en identificar la sección de comodidades |
+
+**Tasa de éxito general: 10/15 tareas completadas (67%)**
+
+**Satisfacción post-prueba (promedio escala 1–5):**
+
+| Pregunta | Promedio |
+| --- | --- |
+| Facilidad para encontrar información | 3.4 / 5 |
+| Confianza en el portal como comprobante oficial | 2.9 / 5 |
+
+**Análisis y conclusiones:**
+
+La tarea 1 y la tarea 3 tuvieron una tasa de éxito del 100%, lo que indica que la información de la reserva y las comodidades son accesibles. El problema crítico se concentra en la **Tarea 2**: el botón de descarga del PDF tiene visibilidad nula en dispositivos móviles al estar ubicado al final de la página sin jerarquía visual. Sofía Herrera y Ana Isabel señalaron que el voucher no mostraba con claridad si el saldo estaba saldado o pendiente, generando desconfianza. El puntaje de confianza de 2.9/5 confirma que el portal aún no transmite suficiente seguridad al huésped.
+
+---
+
+### Ajustes Identificados
+
+| Ajuste identificado | Complejidad | Decisión |
+| --- | --- | --- |
+| Reubicar el botón de descarga PDF al inicio de la página, visible sin scroll | Baja | Aplicado antes de la entrega final |
+| Añadir badge visual de "Pagado" / "Saldo Pendiente" en la cabecera del portal | Baja | Aplicado antes de la entrega final |
+| Rediseño completo de la jerarquía de información del portal móvil | Alta | Documentado como recomendación para mejora futura del proyecto |
+
+---
+
+## Prueba de Usabilidad n.° 2: Configuración de Tarifas Dinámicas por Temporada
+
+### Contexto
+
+El equipo necesitaba validar si los administradores podían configurar de forma autónoma las **reglas de precios por temporada** (US-1.5), una funcionalidad con múltiples parámetros: fechas de vigencia, porcentaje de ajuste, mínimo de noches y días específicos de la semana. El protocolo del Sprint 2 estableció que este flujo debía ser completable por un usuario sin capacitación previa en menos de 5 minutos por regla.
+
+---
+
+### Ejecución — Protocolo
+
+**Participantes reclutados:**
+
+5 personas externas al proyecto, sin conocimiento previo del sistema, representando al perfil de administrador definido en el Sprint 2 (dueños o encargados de inmobiliarias pequeñas):
+
+- **Samuel Herrera** — perfil administrativo general, acostumbrado a herramientas como Google Sheets.
+- **Jacobo Pava** — sin experiencia previa en sistemas de gestión de propiedades.
+- **Emmanuel Alvarez** — usuario frecuente de plataformas SaaS en su trabajo cotidiano.
+- **Sofía Herrera** — administradora de pequeños negocios, familiarizada con manejo de tarifas.
+- **Ana Isabel** — perfil no técnico, representando al usuario más básico del sistema.
+
+**Tareas aplicadas (según protocolo Sprint 2):**
+
+Todas las tareas fueron aplicadas tal como estaban planteadas en el protocolo, sin modificaciones:
+
+1. *"Se acerca Navidad y quieres que todos tus apartamentos cobren un 30% más entre el 20 de diciembre y el 6 de enero, con un mínimo de 5 noches. Configúralo."*
+2. *"Quieres que los viernes y sábados de todo el año tengan un recargo fijo de $50.000. ¿Puedes hacerlo?"*
+3. *"Revisa si ya existe alguna regla activa que afecte el mes de enero."*
+
+**Preguntas de seguimiento (post-prueba, según protocolo Sprint 2):**
+
+- ¿Entendiste en todo momento qué efecto tendría la configuración que estabas haciendo?
+- ¿Hubo algún término o campo que no entendieras? ¿Cuál?
+- ¿Qué tan seguro/a te sentiste de que la regla quedó bien guardada? (Escala 1–5)
+- ¿Qué información adicional necesitarías ver en esta pantalla para sentirte más confiado/a?
+
+---
+
+### Resultados
+
+**Datos recopilados por tarea:**
+
+| Tarea | Participante | Éxito | Tiempo | Errores / Observaciones |
+| --- | --- | --- | --- | --- |
+| Tarea 1 | Samuel Herrera | Sí | 4:20 min | Dudó en el campo "modificador de precio" |
+| Tarea 1 | Jacobo Pava | Sí | 5:50 min | Superó el límite de 5 min; necesitó releer el formulario |
+| Tarea 1 | Emmanuel Alvarez | No | 6:30 min | Confundió porcentaje con valor fijo |
+| Tarea 1 | Sofía Herrera | Sí | 3:45 min | Completó sin errores pero no estaba segura del resultado |
+| Tarea 1 | Ana Isabel | No | 7:00 min | Abandonó el formulario |
+| Tarea 2 | Samuel Herrera | No | 5:10 min | No encontró el selector de días específicos |
+| Tarea 2 | Jacobo Pava | No | 6:00 min | No completó |
+| Tarea 2 | Emmanuel Alvarez | No | 4:50 min | Encontró el selector pero no supo cómo usarlo |
+| Tarea 2 | Sofía Herrera | No | 5:30 min | No completó |
+| Tarea 2 | Ana Isabel | No | 8:00 min | No completó |
+| Tarea 3 | Samuel Herrera | Sí | 1:10 min | Ninguno |
+| Tarea 3 | Jacobo Pava | Sí | 1:40 min | Buscó en sección incorrecta primero |
+| Tarea 3 | Emmanuel Alvarez | Sí | 1:00 min | Ninguno |
+| Tarea 3 | Sofía Herrera | Sí | 0:55 min | Ninguno |
+| Tarea 3 | Ana Isabel | No | 3:00 min | No identificó cuáles reglas estaban activas |
+
+**Tasa de éxito general: 7/15 tareas completadas (47%)**
+
+**Satisfacción post-prueba (promedio escala 1–5):**
+
+| Pregunta | Promedio |
+| --- | --- |
+| Seguridad de que la regla quedó bien guardada | 2.4 / 5 |
+| Claridad de los términos y campos del formulario | 2.1 / 5 |
+
+**Análisis y conclusiones:**
+
+La tasa de éxito del 47% es la más baja de las tres pruebas y representa el hallazgo más crítico del proceso. El motor de precios funciona correctamente a nivel técnico, pero el formulario de configuración es opaco para el perfil de usuario objetivo. Los problemas se concentran en el lenguaje técnico ("modificador de precio") y en la ausencia de retroalimentación visual sobre el resultado de la regla antes de guardarla. La tarea 2 tuvo 0% de éxito, confirmando que la configuración por días específicos de la semana es completamente incomprensible para el usuario no técnico. Ana Isabel resumió el problema central: *"yo solo quiero poner cuánto voy a cobrar, no entiendo qué es un modificador"*.
+
+---
+
+### Ajustes Identificados
+
+| Ajuste identificado | Complejidad | Decisión |
+| --- | --- | --- |
+| Reemplazar "modificador de precio" por lenguaje simple ("¿Cuánto quieres cobrar de más?") | Baja | Aplicado antes de la entrega final |
+| Añadir etiquetas explicativas junto a cada campo del formulario | Baja | Aplicado antes de la entrega final |
+| Simulador de precio en tiempo real ("Con esta regla, una noche costaría $X") | Alta | Documentado como recomendación para mejora futura del proyecto |
+| Rediseño del selector de días con checkboxes visuales (Lun/Mar/Mié...) | Media | Documentado como recomendación para mejora futura del proyecto |
+
+---
+
+## Prueba de Usabilidad n.° 3: Dashboard de Rentabilidad por Propiedad (P&L)
+
+### Contexto
+
+El reporte de rentabilidad por propiedad (US-3.7) era la funcionalidad más esperada por los dueños de las inmobiliarias. El protocolo del Sprint 2 estableció que esta pantalla debía permitir a un usuario sin formación contable identificar el apartamento más rentable del mes en menos de 2 minutos, y distinguir claramente entre ingresos y gastos.
+
+---
+
+### Ejecución — Protocolo
+
+**Participantes reclutados:**
+
+5 personas externas al proyecto, ninguna con formación contable formal, representando al perfil de dueño o director definido en el Sprint 2:
+
+- **Samuel Herrera** — evaluó si los reportes le permitían identificar el apartamento más rentable.
+- **Jacobo Pava** — intentó rastrear un gasto operativo específico dentro del dashboard.
+- **Emmanuel Alvarez** — probó la navegación entre periodos de tiempo (mes, trimestre).
+- **Sofía Herrera** — evaluó si los gráficos eran suficientes para tomar decisiones sin exportar datos.
+- **Ana Isabel** — representó al dueño no técnico que solo quiere saber si su negocio gana o pierde.
+
+**Tareas aplicadas (según protocolo Sprint 2):**
+
+Todas las tareas fueron aplicadas tal como estaban planteadas en el protocolo, sin modificaciones:
+
+1. *"Llevas 3 meses usando el sistema. ¿Cuál de tus apartamentos generó más dinero en el último mes?"*
+2. *"El Apto 205 tuvo una reparación de $800.000 en febrero. ¿Ese gasto aparece reflejado en el reporte?"*
+3. *"¿Cuál fue el ingreso total de toda tu operación en el primer trimestre del año?"*
+
+**Preguntas de seguimiento (post-prueba, según protocolo Sprint 2):**
+
+- ¿En qué momento dudaste o no supiste qué hacer dentro del reporte?
+- ¿Los gráficos y números que viste te permitirían tomar una decisión real sobre tu negocio?
+- ¿Qué tan confiable te parece la información que muestra el dashboard? (Escala 1–5)
+- ¿Faltó alguna información que esperabas ver y no encontraste?
+
+---
+
+### Resultados
+
+**Datos recopilados por tarea:**
+
+| Tarea | Participante | Éxito | Tiempo | Errores / Observaciones |
+| --- | --- | --- | --- | --- |
+| Tarea 1 | Samuel Herrera | Sí | 1:30 min | Ninguno |
+| Tarea 1 | Jacobo Pava | Sí | 1:50 min | Confundió "ingreso bruto" con "balance neto" |
+| Tarea 1 | Emmanuel Alvarez | Sí | 1:10 min | Ninguno |
+| Tarea 1 | Sofía Herrera | Sí | 1:45 min | Ninguno |
+| Tarea 1 | Ana Isabel | No | 3:20 min | No encontró cómo filtrar por mes |
+| Tarea 2 | Samuel Herrera | No | 4:00 min | No distinguió los gastos de los ingresos en la gráfica |
+| Tarea 2 | Jacobo Pava | Sí | 3:30 min | Lo logró tras varios intentos de navegación |
+| Tarea 2 | Emmanuel Alvarez | No | 4:10 min | Confundió "línea analítica" con un error del sistema |
+| Tarea 2 | Sofía Herrera | No | 5:00 min | Esperaba ver una sección separada de gastos |
+| Tarea 2 | Ana Isabel | No | 5:30 min | No completó |
+| Tarea 3 | Samuel Herrera | Sí | 2:00 min | Ninguno |
+| Tarea 3 | Jacobo Pava | Sí | 2:30 min | Tardó en encontrar el filtro de trimestre |
+| Tarea 3 | Emmanuel Alvarez | Sí | 1:45 min | Ninguno |
+| Tarea 3 | Sofía Herrera | Sí | 2:10 min | Ninguno |
+| Tarea 3 | Ana Isabel | No | 4:00 min | No completó; no entendió cómo agrupar por trimestre |
+
+**Tasa de éxito general: 9/15 tareas completadas (60%)**
+
+**Satisfacción post-prueba (promedio escala 1–5):**
+
+| Pregunta | Promedio |
+| --- | --- |
+| Confianza en la información del dashboard | 2.8 / 5 |
+| Utilidad para tomar decisiones de negocio | 3.1 / 5 |
+
+**Análisis y conclusiones:**
+
+La tarea 1 tuvo una tasa de éxito del 80%, lo que indica que identificar el apartamento más rentable es razonablemente accesible. Sin embargo, la tarea 2 cayó al 20% de éxito: los usuarios no lograban distinguir entre ingresos y gastos al estar mezclados en una sola vista sin separación visual clara. El término "línea analítica" fue señalado por Emmanuel Alvarez como confuso al punto de parecer un error del sistema. Ana Isabel resumió el problema general: *"veo números pero no sé si eso es bueno o malo"*. El puntaje de confianza de 2.8/5 indica que el dashboard, aunque funcional, no genera la certeza necesaria para que un dueño tome decisiones con base en él.
+
+---
+
+### Ajustes Identificados
+
+| Ajuste identificado | Complejidad | Decisión |
+| --- | --- | --- |
+| Separar el reporte en tres vistas: Ingresos, Gastos y Balance Neto | Baja | Aplicado antes de la entrega final |
+| Reemplazar "línea analítica" por lenguaje cotidiano ("Movimientos del apartamento") | Baja | Aplicado antes de la entrega final |
+| Añadir filtro de trimestre con selector visual y presets (Q1, Q2, Q3, Q4) | Alta | Documentado como recomendación para mejora futura del proyecto |
+| Añadir indicadores visuales de tendencia (flechas arriba/abajo) por propiedad | Media | Documentado como recomendación para mejora futura del proyecto |
 
 ---
 
