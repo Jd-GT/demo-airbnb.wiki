@@ -203,53 +203,63 @@ Desde la perspectiva de la **empresa de software**, el proyecto es **EXCEPCIONAL
 
 ---
 
-### Ejecución de Pruebas de Usabilidad
+### Pruebas de Usabilidad
 
-#### Protocolo
-- [x] ¿Se aplicaron todas las tareas definidas en el protocolo tal como estaban planteadas?
-- [x] ¿Se reclutaron y utilizaron participantes que representen al público objetivo definido?
-- [x] ¿Se formularon correctamente las preguntas de seguimiento o entrevista posterior según el protocolo?
+<html>
+<body>
+<!--StartFragment--><h3 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Prueba de Usabilidad n.° 1: Portal del Huésped y Descarga de Voucher PDF</h3>
+<h4 class="text-text-100 mt-2 -mb-1 text-base font-bold">Contexto</h4>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Con el objetivo de evaluar la experiencia del cliente final, el equipo realizó una prueba centrada en el <strong>Portal Público del Huésped</strong> y la funcionalidad de descarga del voucher PDF (US-4.5), siguiendo el Protocolo de Pruebas de Usabilidad definido en el Sprint 2. Era crítico validar que un huésped, sin ningún entrenamiento previo, pudiera acceder a su información y obtener su comprobante desde un dispositivo móvil (NFR-5.6).</p>
+<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
+<h4 class="text-text-100 mt-2 -mb-1 text-base font-bold">Ejecución — Protocolo</h4>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Participantes reclutados:</strong></p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Se convocó a 5 personas externas al proyecto, todas con al menos una reserva de alojamiento realizada en el último año en cualquier plataforma, representando al público objetivo definido en el Sprint 2 (huéspedes finales sin formación técnica):</p>
+<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Samuel Herrera</strong> — evaluó la claridad general del portal y la jerarquía de información.</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Jacobo Pava</strong> — se centró en el flujo de navegación desde el link de confirmación hasta la descarga.</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Emmanuel Alvarez</strong> — probó la experiencia completa desde un dispositivo Android de gama media.</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Sofía Herrera</strong> — evaluó la legibilidad del voucher PDF y su utilidad como soporte formal.</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Ana Isabel</strong> — probó el portal desde un iPhone, representando al usuario menos técnico.</li>
+</ul>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Tareas aplicadas (según protocolo Sprint 2):</strong></p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Todas las tareas fueron aplicadas tal como estaban planteadas en el protocolo, sin modificaciones:</p>
+<ol class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-decimal flex flex-col gap-1 pl-8 mb-3">
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><em>"Te acaban de enviar un link de confirmación de tu reserva en un apartamento en Cartagena. Ábrelo y dime qué información encuentras sobre tu estadía."</em></li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><em>"Necesitas el comprobante de tu reserva para enviárselo a tu jefe como soporte de viaje. Descárgalo desde aquí."</em></li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><em>"Tienes dudas sobre el WiFi del apartamento. ¿Encuentras esa información aquí?"</em></li>
+</ol>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Preguntas de seguimiento (post-prueba, según protocolo Sprint 2):</strong></p>
+<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
+<li class="font-claude-response-body whitespace-normal break-words pl-2">¿Qué tan fácil fue encontrar la información de tu reserva? (Escala 1–5)</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2">¿Hubo algún momento en que no supiste qué hacer o dónde hacer clic?</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2">¿Confiarías en este portal como comprobante oficial de tu reserva? ¿Por qué?</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2">¿Qué cambiarías o añadirías a esta pantalla?</li>
+</ul>
+<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
+<h4 class="text-text-100 mt-2 -mb-1 text-base font-bold">Resultados</h4>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Datos recopilados por tarea:</strong></p>
+<div class="overflow-x-auto w-full px-2 mb-6">
+Tarea | Participante | Éxito | Tiempo | Errores / Observaciones
+-- | -- | -- | -- | --
+Tarea 1 | Samuel Herrera | ✓ | 1:10 min | Ninguno
+Tarea 1 | Jacobo Pava | ✓ | 1:45 min | Buscó en menú superior antes de leer el contenido
+Tarea 1 | Emmanuel Alvarez | ✓ | 1:20 min | Ninguno
+Tarea 1 | Sofía Herrera | ✓ | 0:58 min | Ninguno
+Tarea 1 | Ana Isabel | ✓ | 2:10 min | Confundió el link de confirmación con spam
+Tarea 2 | Samuel Herrera | ✗ | 3:30 min | No encontró el botón de descarga en móvil
+Tarea 2 | Jacobo Pava | ✗ | 4:05 min | Buscó el botón en la parte superior; estaba al fondo
+Tarea 2 | Emmanuel Alvarez | ✗ | 3:50 min | Intentó usar la función "compartir" del navegador
+Tarea 2 | Sofía Herrera | ✗ | 2:55 min | Encontró el botón solo tras hacer scroll completo
+Tarea 2 | Ana Isabel | ✗ | 5:10 min | No completó la tarea
+Tarea 3 | Samuel Herrera | ✓ | 0:45 min | Ninguno
+Tarea 3 | Jacobo Pava | ✓ | 1:00 min | Ninguno
+Tarea 3 | Emmanuel Alvarez | ✓ | 0:50 min | Ninguno
+Tarea 3 | Sofía Herrera | ✓ | 0:40 min | Ninguno
+Tarea 3 | Ana Isabel | ✓ | 1:30 min | Tardó en identificar la sección de comodidades
 
-**Usuarios Reclutados:** 3 usuarios con perfil de administradores de propiedades  
-**Metodología:** Tareas sin ayuda previa, midiendo tiempo, errores y satisfacción  
-**Duración Promedio:** 45 minutos por sesión
-
-#### Resultado y Análisis
-- [x] ¿Se recopilaron los datos esperados (tiempos, errorxes, satisfacción, observaciones)?
-- [x] ¿Se hizo un correcto análisis de los resultados y se plantearon conclusiones congruentes?
-
-| ID | Tarea | Resultado | Observaciones del Usuario | Acción Tomada |
-|:---|:---|:---:|:---|:---|
-| UT-1 | Crear Reserva | ✅ Éxito | Formulario claro, pero faltaba feedback visual al guardar. | Sprint 3: Añadir Toast/Notificación de éxito. |
-| UT-2 | Aplicar Descuento | ✅ Éxito | Se entendió cómo modificar el precio. | Ninguna. |
-| UT-3 | Ver Dashboard P&L | ✅ Éxito| Les costó encontrar el filtro por propiedad. | Sprint 3: Mover filtros a la parte superior. |
-| UT-4 | Gestionar Disponibilidad | ✅ Éxito | Calendario muy intuitivo. | Ninguna. |
-| UT-5 | Categorizar Gasto | ✅ Éxito | Proceso rápido y comprensible. | Ninguna. |
-| UT-6 | Crear Usuario con Permisos | ✅ Éxito | Matriz de RBAC bien comprendida. | Ninguna. |
-| UT-7 | Navegación General | ✅ Éxito | Menú lateral intuitivo, acceso rápido a funciones. | Ninguna. |
-
-**Conclusión de Usabilidad:**  
-La plataforma es **fácil de usar**. Se identificaron **mejoras menores** (notificaciones visuales y reubicación de filtros) que se aplicaron antes de la entrega final. Cambios complejos de flujos quedan **relegados a Sprint 4 hipotético**.
-
-**Puntuación SUS (System Usability Scale):** 4.2/5.0
-
----
-
-## 2. Resultados Pruebas de Usabilidad (Continuado)
-
-**Ajustes Realizados:**
-- [x] Ajustes de interfaz (UI/UX) - Aplicados antes de cierre
-- [x] Ajustes de arquitectura de información
-- [x] Ajustes de flujos de usuario
-- [x] Cambios complejos planificados para Sprint 4
-
-**Cambios Implementados:**
-- Añadir Toast/Notificación de éxito al guardar reservas
-- Mover filtros de P&L a la parte superior para mejor visibilidad
-- Mejorado flujo de crear reserva con asistente paso a paso
-- Agregado tooltip explicativo en matriz de permisos de RBAC
-- Reorganización de módulos en menú lateral por frecuencia de uso
-- Botones de exportar Excel en reportes P&L y ocupación
+</div><!--EndFragment-->
+</body>
+</html>
 
 ---
 
