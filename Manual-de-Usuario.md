@@ -7,7 +7,7 @@ A continuación, te explicamos paso a paso cómo utilizar las funciones principa
 ---
 
 ## 0. Nuestra Landing Page
-<img width="1919" height="843" alt="image" src="https://github.com/user-attachments/assets/711be147-ae07-4c82-801c-97f98e523e20" />
+<img width="200" height="843" alt="image" src="https://github.com/user-attachments/assets/711be147-ae07-4c82-801c-97f98e523e20" />
 
 
 ## 1. Inicio de sesion
@@ -32,8 +32,7 @@ Qué debes revisar:
 2. Que se vean los graficos.
 3. Que aparezcan proximos movimientos (entradas y salidas).
 
-<img width="1200" alt="Dashboard" src="https://github.com/user-attachments/assets/874172dc-9939-415e-a1f4-95be5b006e62" />
-
+<img width="200" height="854" alt="image" src="https://github.com/user-attachments/assets/2e29aa6b-bc0c-494c-9858-a101842639b8" />
 ---
 
 ## 3. Propiedades
