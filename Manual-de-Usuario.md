@@ -135,8 +135,7 @@ Qué debes probar:
 2. Probar la vista previa del mensaje.
 3. Descargar el comprobante en PDF (si aplica).
 
-<img width="1200" alt="Plantillas" src="https://github.com/user-attachments/assets/2d9cccc2-2cf4-4203-a3be-b10ddc4400c6" />
-
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/6b327cad-7eba-426e-8254-62f52fd1e910" />
 ---
 
 ## 11. Integraciones
