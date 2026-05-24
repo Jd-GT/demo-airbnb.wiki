@@ -6,6 +6,10 @@ A continuación, te explicamos paso a paso cómo utilizar las funciones principa
 
 ---
 
+## 0. Nuestra Landing Page
+<img width="1919" height="843" alt="image" src="https://github.com/user-attachments/assets/711be147-ae07-4c82-801c-97f98e523e20" />
+
+
 ## 1. Inicio de sesion
 
 Pantalla: `Login`
