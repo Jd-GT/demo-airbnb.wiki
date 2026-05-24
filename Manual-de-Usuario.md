@@ -1,5 +1,9 @@
 # Manual de Usuario - Emilamar PMS
 
+Descargar Pdf ->  [Manual_Usuario.pdf](https://github.com/user-attachments/files/28188564/Manual_Usuario.pdf)
+
+
+
 ¡Bienvenido a Emilamar PMS! Esta plataforma centralizada te permitirá gestionar tus propiedades, unificar tus reservas (de Airbnb, Booking, WhatsApp) y llevar el control financiero de tu negocio de rentas vacacionales en un solo lugar.
 
 A continuación, te explicamos paso a paso cómo utilizar las funciones principales del sistema.
@@ -24,6 +28,7 @@ Qué debes probar:
 ---
 
 ## 2. Panel principal (Dashboard)
+
 
 Pantalla: `Inicio`
 
